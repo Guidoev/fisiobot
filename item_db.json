@@ -1,0 +1,4711 @@
+[
+    {
+        "id": 1,
+        "item": "Tavolo IKB",
+        "author": "Yves Klein",
+        "year": "1961",
+        "image_url": "https://www.cavalliarreda.it/wp-content/uploads/2022/10/IMG_20221214_113012.jpg",
+        "item_options": [
+            "Tavolo Noguchi",
+            "Tavolo Saarinen",
+            "Tavolo Tulip"
+        ],
+        "author_options": [
+            "Pierre Soulages",
+            "Jean Tinguely",
+            "Jasper Johns"
+        ]
+    },
+    {
+        "id": 2,
+        "item": "Lampada Eclisse",
+        "author": "Vico Magistretti",
+        "year": "1965",
+        "image_url": "https://www.unprogetto.com/wp-content/uploads/2016/11/unprogetto_Vico_Magistretti_Eclisse_Artemide_2.jpg",
+        "item_options": [
+            "Lampada Tizio",
+            "Lampada Arco",
+            "Lampada Pipistrello"
+        ],
+        "author_options": [
+            "Ettore Sottsass",
+            "Gio Ponti",
+            "Pier Giacomo Castiglioni"
+        ]
+    },
+    {
+        "id": 3,
+        "item": "Poltrona Barcelona",
+        "author": "Ludwig Mies van der Rohe & Lilly Reich",
+        "year": "1929",
+        "image_url": "https://www.myareadesign.it/files/archivio2_1_Files/Foto/183940.JPG",
+        "item_options": [
+            "Poltrona Egg",
+            "Poltrona Swan",
+            "Poltrona Chesterfield"
+        ],
+        "author_options": [
+            "Bauhaus",
+            "Walter Gropius",
+            "Marcel Breuer"
+        ]
+    },
+    {
+        "id": 4,
+        "item": "Sedia Wassily",
+        "author": "Marcel Breuer",
+        "year": "1925",
+        "image_url": "https://i1.wp.com/sbandiu.com/wp-content/uploads/2017/04/wassily1.jpg?fit=1257,915&ssl=1",
+        "item_options": [
+            "Sedia Panton",
+            "Sedia Cesca",
+            "Sedia Eames Lounge Chair"
+        ],
+        "author_options": [
+            "Ludwig Mies van der Rohe",
+            "Le Corbusier",
+            "Walter Gropius"
+        ]
+    },
+    {
+        "id": 5,
+        "item": "Sedia Cesca",
+        "author": "Marcel Breuer",
+        "year": "1928",
+        "image_url": "https://www.designperte.it/upl/sedia-cesca-marcel-breuer-in-paglia-laccata-nero.jpg",
+        "item_options": [
+            "Sedia Wassily",
+            "Sedia Zig-Zag",
+            "Sedia Panton"
+        ],
+        "author_options": [
+            "Gerrit Rietveld",
+            "Jean Prouvé",
+            "Charlotte Perriand"
+        ]
+    },
+    {
+        "id": 6,
+        "item": "Sedia Zig-Zag",
+        "author": "Gerrit Rietveld",
+        "year": "1934",
+        "image_url": "https://www.designperte.it/upl/1453384476-sedia-zig-zag-g-t-rietveldjpg.jpg",
+        "item_options": [
+            "Poltrona LC2",
+            "Sedia Tulip",
+            "Sedia Plastic Chair"
+        ],
+        "author_options": [
+            "Theo van Doesburg",
+            "Henri van de Velde",
+            "Julius Klinger"
+        ]
+    },
+    {
+        "id": 7,
+        "item": "Sedia Red and Blue",
+        "author": "Gerrit Rietveld",
+        "year": "1918",
+        "image_url": "https://i.pinimg.com/originals/b3/dd/40/b3dd40cbccadc5dd13253207eae6757e.jpg",
+        "item_options": [
+            "Sedia Barcelona",
+            "Sedia Cesca",
+            "Sedia Tulip"
+        ],
+        "author_options": [
+            "Wassily Kandinsky",
+            "El Lissitzky",
+            "Vladimir Tatlin"
+        ]
+    },
+    {
+        "id": 8,
+        "item": "Poltrona LC2",
+        "author": "Le Corbusier, Pierre Jeanneret & Charlotte Perriand",
+        "year": "1928",
+        "image_url": "https://it.privatefloor.com/images/variations/2865_sq.jpeg",
+        "item_options": [
+            "Poltrona Egg",
+            "Poltrona Up5 e Up6",
+            "Poltrona Panton"
+        ],
+        "author_options": [
+            "Alvar Aalto",
+            "Jean Prouvé",
+            "George Nelson"
+        ]
+    },
+    {
+        "id": 9,
+        "item": "Chaise Longue LC4",
+        "author": "Le Corbusier, Pierre Jeanneret & Charlotte Perriand",
+        "year": "1928",
+        "image_url": "https://www.madformodern.com.uy/producto/lc4-chaise-longue-le-corbusier/LC4-Chaise-11-beige-leather.jpg",
+        "item_options": [
+            "Sedia Tulip",
+            "Poltrona LC4",
+            "Poltrona Vanity Fair"
+        ],
+        "author_options": [
+            "Ron Arad",
+            "Antonio Citterio",
+            "Piero Lissoni"
+        ]
+    },
+    {
+        "id": 10,
+        "item": "Sedia Panton",
+        "author": "Verner Panton",
+        "year": "1960",
+        "image_url": "https://data.chiarenza.store/imgprodotto/panton-chair-sedia-rosso-classico_363_zoom.jpg",
+        "item_options": [
+            "Poltrona Swan",
+            "Poltrona Egg",
+            "Sedia Eiffel"
+        ],
+        "author_options": [
+            "Harry Bertoia",
+            "George Nakashima",
+            "Florence Knoll"
+        ]
+    },
+    {
+        "id": 11,
+        "item": "Sedia Tulip",
+        "author": "Eero Saarinen",
+        "year": "1955-56",
+        "image_url": "https://1.bp.blogspot.com/-YVvm1WJuJq0/Vyj-Uut-79I/AAAAAAAAOjk/0-C-9ztcT5IlCx5VT3aZeFWHmKAfG8cRgCLcB/s1600/sedia+tulip+saarinen2.jpg",
+        "item_options": [
+            "Sedia Panton",
+            "Sedia Eames Lounge Chair & Ottoman",
+            "Sedia Thonet"
+        ],
+        "author_options": [
+            "Arne Jacobsen",
+            "Hans Wegner",
+            "Vico Magistretti"
+        ]
+    },
+    {
+        "id": 12,
+        "item": "Tavolo Tulip",
+        "author": "Eero Saarinen",
+        "year": "1956",
+        "image_url": "https://www.casarredo.it/wp-content/uploads/2021/08/ovale-tavolo-tulip.jpg",
+        "item_options": [
+            "Sedia Plastic Chair",
+            "Sedia Thonet",
+            "Sedia Panton"
+        ],
+        "author_options": [
+            "Isamu Noguchi",
+            "Jean Prouvé",
+            "Alvar Aalto"
+        ]
+    },
+    {
+        "id": 13,
+        "item": "Sedia Eames Lounge Chair & Ottoman",
+        "author": "Charles & Ray Eames",
+        "year": "1956",
+        "image_url": "https://i0.wp.com/luiestoel.com/wp-content/uploads/2019/04/Eames-lounge-chair-in-palissander-1-www.luiestoel.com_.jpg?w=2048&ssl=1",
+        "item_options": [
+            "Sedia Eiffel",
+            "Poltrona LC2",
+            "Poltrona Vanity Fair"
+        ],
+        "author_options": [
+            "Eero Saarinen",
+            "Gerrit Rietveld",
+            "Hans J. Wegner"
+        ]
+    },
+    {
+        "id": 14,
+        "item": "Sedia Eiffel (DSW, DSR, DAW, DAR)",
+        "author": "Charles & Ray Eames",
+        "year": "1950",
+        "image_url": "https://i.pinimg.com/originals/aa/ca/8e/aaca8e7f5467e776334a6478732c710e.jpg",
+        "item_options": [
+            "Poltrona Swan",
+            "Poltrona Sacco",
+            "Sedia Panton"
+        ],
+        "author_options": [
+            "Pierre Paulin",
+            "Michele De Lucchi",
+            "Vico Magistretti"
+        ]
+    },
+    {
+        "id": 15,
+        "item": "Sedia Plastic Chair",
+        "author": "Charles & Ray Eames",
+        "year": "1950",
+        "image_url": "https://www.allmyhome.com/21693-large_default/sedia-eames-plastic-chair-dsw-vitra.jpg",
+        "item_options": [
+            "Lampada Eclisse",
+            "Lampada Tolomeo",
+            "Lampada Atollo"
+        ],
+        "author_options": [
+            "Piero Lissoni",
+            "Philippe Starck",
+            "Marc Newson"
+        ]
+    },
+    {
+        "id": 16,
+        "item": "Poltrona Egg",
+        "author": "Arne Jacobsen",
+        "year": "1958",
+        "image_url": "https://blog.essenciamoveis.com.br/wp-content/uploads/2011/01/poltrona-egg-1.jpg",
+        "item_options": [
+            "Poltrona LC2",
+            "Sedia Panton",
+            "Poltrona Swan"
+        ],
+        "author_options": [
+            "Norman Foster",
+            "Renzo Piano",
+            "Zaha Hadid"
+        ]
+    },
+    {
+        "id": 17,
+        "item": "Poltrona Swan",
+        "author": "Arne Jacobsen",
+        "year": "1958",
+        "image_url": "https://www.bauhausreedition.com/img/articoli/prodotti/big/30-122.jpg",
+        "item_options": [
+            "Poltrona Sacco",
+            "Poltrona Vanity Fair",
+            "Poltrona Up5 e Up6"
+        ],
+        "author_options": [
+            "Piet Mondrian",
+            "Theo van Doesburg",
+            "Le Corbusier"
+        ]
+    },
+    {
+        "id": 18,
+        "item": "Sedia Series 7",
+        "author": "Arne Jacobsen",
+        "year": "1955",
+        "image_url": "https://www.longho.it/wp-content/uploads/2022/10/Fritz-Hansen-Sedia-Series-7-basamento-nero-scocca-Orange-longho-design-palermo-1.jpg",
+        "item_options": [
+            "Sedia Eames Lounge Chair",
+            "Sedia Tulip",
+            "Sedia Superleggera"
+        ],
+        "author_options": [
+            "Franco Albini",
+            "Gio Ponti",
+            "Gerrit Rietveld"
+        ]
+    },
+    {
+        "id": 19,
+        "item": "Sedia Superleggera",
+        "author": "Gio Ponti",
+        "year": "1957",
+        "image_url": "https://www.lucianocolantonio.com/wp-content/uploads/2012/05/lucianocolantonio_0100.jpg",
+        "item_options": [
+            "Poltrona Up5 e Up6",
+            "Poltrona Egg",
+            "Poltrona Swan"
+        ],
+        "author_options": [
+            "Gio Ponti",
+            "Franco Albini",
+            "Ludovico Cademartori"
+        ]
+    },
+    {
+        "id": 20,
+        "item": "Poltrona Vanity Fair",
+        "author": "Renzo Frau",
+        "year": "1930",
+        "image_url": "https://img.edilportale.com/product-thumbs/2b_vanity-fair-xc-footstool-poltrona-frau-522642-reldbb3024c.jpg",
+        "item_options": [
+            "Sedia Eiffel",
+            "Sedia Thonet",
+            "Sedia Louis Ghost"
+        ],
+        "author_options": [
+            "Aldo Rossi",
+            "Michelangelo Antonioni",
+            "Achille Castiglioni"
+        ]
+    },
+    {
+        "id": 21,
+        "item": "Divano Chesterfield",
+        "author": "Origine inglese",
+        "year": "XVIII secolo",
+        "image_url": "https://img.archiexpo.it/images_ae/photo-g/162103-14802711.jpg",
+        "item_options": [
+            "Sedia Eames Lounge Chair",
+            "Sedia Panton",
+            "Sedia Zig-Zag"
+        ],
+        "author_options": [
+            "George Nelson",
+            "Vitra",
+            "Bauhaus"
+        ]
+    },
+    {
+        "id": 22,
+        "item": "Tavolo Noguchi",
+        "author": "Isamu Noguchi",
+        "year": "1944",
+        "image_url": "https://sonyawinner.com/wp-content/uploads/2021/04/Designer-Coffee-Table-Noguchi-Table-LR-scaled.jpg",
+        "item_options": [
+            "Tavolo Barcelona",
+            "Tavolo Saarinen",
+            "Tavolo Eames"
+        ],
+        "author_options": [
+            "Zaha Hadid",
+            "Jean Prouvé",
+            "Ettore Sottsass"
+        ]
+    },
+    {
+        "id": 23,
+        "item": "Poltrona Up5 e Up6",
+        "author": "Gaetano Pesce",
+        "year": "1969",
+        "image_url": "https://i.pinimg.com/originals/d2/9f/10/d29f10cfdff1fc08eedeb1243e1f92f6.jpg",
+        "item_options": [
+            "Poltrona Sacco",
+            "Poltrona Vanity Fair",
+            "Poltrona LC2"
+        ],
+        "author_options": [
+            "Paola Navone",
+            "Franco Albini",
+            "Joe Colombo"
+        ]
+    },
+    {
+        "id": 24,
+        "item": "Poltrona Sacco",
+        "author": "Gatti, Paolini & Teodoro",
+        "year": "1968",
+        "image_url": "https://www.museoomero.it/wp-content/uploads/2021/12/Opera-Sacco__AAB5626-Gatti-Teodoro-Paolini-1-1024x1536.jpg",
+        "item_options": [
+            "Poltrona LC2",
+            "Poltrona Panton",
+            "Poltrona Egg"
+        ],
+        "author_options": [
+            "Willy Rizzo",
+            "Giuseppe Scapinelli",
+            "Bruno Munari"
+        ]
+    },
+    {
+        "id": 25,
+        "item": "Sedia Thonet No. 14",
+        "author": "Michael Thonet",
+        "year": "1859",
+        "image_url": "https://media.architecturaldigest.com/photos/5df7bb670ab24f00083ba45f/master/w_1280,c_limit/1566581639724.jpg",
+        "item_options": [
+            "Sedia Eames Lounge Chair",
+            "Sedia Superleggera",
+            "Sedia Panton"
+        ],
+        "author_options": [
+            "Joseph Albers",
+            "Charles Eames",
+            "Wassily Kandinsky"
+        ]
+    },
+    {
+        "id": 26,
+        "item": "Lampada Arco",
+        "author": "Achille & Pier Giacomo Castiglioni",
+        "year": "1962",
+        "image_url": "https://www.interiornotes.com/wp-content/uploads/2019/02/FLOS_ARCO.jpg",
+        "item_options": [
+            "Lampada Tolomeo",
+            "Lampada Tizio",
+            "Lampada Atollo"
+        ],
+        "author_options": [
+            "Mies van der Rohe",
+            "Pierre Jeanneret",
+            "Charlotte Perriand"
+        ]
+    },
+    {
+        "id": 27,
+        "item": "Lampada Atollo",
+        "author": "Vico Magistretti",
+        "year": "1977",
+        "image_url": "https://cdn.finestresullarte.info/rivista/immagini/2023/2475/vico-magistretti-lampada-atollo.jpg",
+        "item_options": [
+            "Lampada Eclisse",
+            "Lampada Arco",
+            "Lampada Anglepoise"
+        ],
+        "author_options": [
+            "Arne Jacobsen",
+            "Ludwig Mies van der Rohe",
+            "Le Corbusier"
+        ]
+    },
+    {
+        "id": 28,
+        "item": "Lampada Tizio",
+        "author": "Richard Sapper",
+        "year": "1972",
+        "image_url": "https://www.deplain.com/media/catalog/product/cache/2/image/9df78eab33525d08d6e5fb8d27136e95/a/r/artemide-tizio-table-lamp-8-_1.jpg",
+        "item_options": [
+            "Lampada Tizio",
+            "Lampada Atollo",
+            "Lampada Arco"
+        ],
+        "author_options": [
+            "Bauhaus",
+            "Frank Lloyd Wright",
+            "Mies van der Rohe"
+        ]
+    },
+    {
+        "id": 29,
+        "item": "Lampada Tolomeo",
+        "author": "Michele De Lucchi & Giancarlo Fassina",
+        "year": "1987",
+        "image_url": "https://media.madeindesign.com/nuxeo/products/0/4/lampada-da-lettura-tolomeo-alluminio_madeindesign_161354_original.jpg",
+        "item_options": [
+            "Lampada Anglepoise",
+            "Lampada PH5",
+            "Lampada Tolomeo"
+        ],
+        "author_options": [
+            "Ron Arad",
+            "Vico Magistretti",
+            "Marco Zanuso"
+        ]
+    },
+    {
+        "id": 30,
+        "item": "Lampada Pipistrello",
+        "author": "Gae Aulenti",
+        "year": "1965",
+        "image_url": "http://media.madeindesign.com/nuxeo/divers/f/c/fcb1c05f-3de6-4f66-84da-60c09d79469b.jpg",
+        "item_options": [
+            "Lampada Arco",
+            "Lampada PH5",
+            "Lampada Tizio"
+        ],
+        "author_options": [
+            "Marc Newson",
+            "Tord Boontje",
+            "Ross Lovegrove"
+        ]
+    },
+    {
+        "id": 31,
+        "item": "Lampada PH5",
+        "author": "Poul Henningsen",
+        "year": "1958",
+        "image_url": "https://www.tattahome.com/152803-large_default/louis-poulsen-ph5-lampada-a-sospensione-blu-monocromatico.jpg",
+        "item_options": [
+            "Lampada Anglepoise",
+            "Lampada Arco",
+            "Lampada Tizio"
+        ],
+        "author_options": [
+            "Charles & Ray Eames",
+            "Harry Bertoia",
+            "Vico Magistretti"
+        ]
+    },
+    {
+        "id": 32,
+        "item": "Lampada Anglepoise",
+        "author": "George Carwardine",
+        "year": "1932",
+        "image_url": "https://www.tattahome.com/34113-large_default/anglepoise-original-1227-mini-desk-lampada-da-tavolo.jpg",
+        "item_options": [
+            "Lampada Eclisse",
+            "Lampada Tolomeo",
+            "Lampada Atollo"
+        ],
+        "author_options": [
+            "Isamu Noguchi",
+            "Pierre Paulin",
+            "Herman Miller"
+        ]
+    },
+    {
+        "id": 33,
+        "item": "Libreria Carlton",
+        "author": "Ettore Sottsass",
+        "year": "1981",
+        "image_url": "https://media.madeindesign.com/nuxeo/products/f/0/libreria-carlton-multicolore_madeindesign_221514_original.jpg",
+        "item_options": [
+            "Libreria Usm Haller",
+            "Libreria Eames",
+            "Libreria Bertoia"
+        ],
+        "author_options": [
+            "Philip Johnson",
+            "Gerrit Rietveld",
+            "Hans Wegner"
+        ]
+    },
+    {
+        "id": 34,
+        "item": "Sedia First",
+        "author": "Michele De Lucchi",
+        "year": "1983",
+        "image_url": "https://lapiniarezzo.it/wp-content/uploads/2020/07/Sedia-First-Stefano-Giovannoni-49M.jpg",
+        "item_options": [
+            "Sedia Panton",
+            "Sedia Thonet",
+            "Sedia Plastic Chair"
+        ],
+        "author_options": [
+            "Poul Kjærholm",
+            "Le Corbusier",
+            "Eero Saarinen"
+        ]
+    },
+    {
+        "id": 35,
+        "item": "Sedia Louis Ghost",
+        "author": "Philippe Starck",
+        "year": "2002",
+        "image_url": "https://www.casafacile.it/content/uploads/2017/09/4852_4853_louis-ghost_starck_gruppo-color.jpg",
+        "item_options": [
+            "Sedia Louis Ghost",
+            "Sedia Panton",
+            "Sedia Tulip"
+        ],
+        "author_options": [
+            "Giorgio Armani",
+            "Dieter Rams",
+            "Patricia Urquiola"
+        ]
+    },
+    {
+        "id": 36,
+        "item": "Sedia Masters",
+        "author": "Philippe Starck",
+        "year": "2010",
+        "image_url": "https://www.sbandiu.com/wp-content/uploads/2020/02/sedia-masters-kartell.jpg",
+        "item_options": [
+            "Sedia Panton",
+            "Sedia Eames Lounge Chair",
+            "Sedia Eiffel"
+        ],
+        "author_options": [
+            "Ettore Sottsass",
+            "Gerrit Rietveld",
+            "Renzo Piano"
+        ]
+    },
+    {
+        "id": 37,
+        "item": "Tavolino Boby",
+        "author": "Joe Colombo",
+        "year": "1969",
+        "image_url": "https://storage.googleapis.com/deesup_vendure_prod/preview/ed/iconico-carrello-tavolino-boby-bieffeplast-331820-1__preview.jpg",
+        "item_options": [
+            "Sedia Panton",
+            "Sedia Plastic Chair",
+            "Sedia Louis Ghost"
+        ],
+        "author_options": [
+            "Ludwig Mies van der Rohe",
+            "Hans Wegner",
+            "Wassily Kandinsky"
+        ]
+    },
+    {
+        "id": 38,
+        "item": "iMac G3",
+        "author": "Jonathan Ive",
+        "year": "1998",
+        "image_url": "http://www.mac-history.de/wp-content/uploads/2008/05/apple_imac_g3.jpg",
+        "item_options": [
+            "MacBook G3",
+            "Mac Mini G3",
+            "iPod G3"
+        ],
+        "author_options": [
+            "Eileen Gray",
+            "Max Bill",
+            "Aldo Rossi"
+        ]
+    },
+    {
+        "id": 39,
+        "item": "iPod",
+        "author": "Jonathan Ive",
+        "year": "2001",
+        "image_url": "https://cdn.britannica.com/79/146179-050-A9E577B7/iPod-2001.jpg",
+        "item_options": [
+            "iPad",
+            "iPhone",
+            "iPod Nano"
+        ],
+        "author_options": [
+            "Alvar Aalto",
+            "Willy Rizzo",
+            "Piero Lissoni"
+        ]
+    },
+    {
+        "id": 40,
+        "item": "iPhone",
+        "author": "Jonathan Ive",
+        "year": "2007",
+        "image_url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6341/6341344cv11d.jpg",
+        "item_options": [
+            "iPad",
+            "iPhone 7",
+            "iMac G3"
+        ],
+        "author_options": [
+            "Jony Ive",
+            "Marc Newson",
+            "Sir Terence Conran"
+        ]
+    },
+    {
+        "id": 41,
+        "item": "MacBook Air",
+        "author": "Jonathan Ive",
+        "year": "2008",
+        "image_url": "https://www.lifewire.com/thmb/rSUBg44wBYfr0Am2iVy-1tdHQrM=/1500x1000/filters:fill(auto,1)/_hero_horiz_MacBook-Air-M1-2020-Computer-1-030783bfc1ec44f6be220018b3b89239.jpg",
+        "item_options": [
+            "MacBook Pro",
+            "HP Spectre x360",
+            "Dell XPS 13"
+        ],
+        "author_options": [
+            "Jony Ive",
+            "Tony Fadell",
+            "Sir Jonathan Ive"
+        ]
+    },
+    {
+        "id": 42,
+        "item": "Braun SK4 (Snow White's Coffin)",
+        "author": "Dieter Rams & Hans Gugelot",
+        "year": "1956",
+        "image_url": "https://braunaudio.de/wp-content/uploads/2018/01/braun-phonosuper-SK4-schneewittchensargFoto_Hilarmont.jpg",
+        "item_options": [
+            "Philips CD1000",
+            "Braun SK2",
+            "Sony PS-1150"
+        ],
+        "author_options": [
+            "Dieter Rams",
+            "Hans Gugelot",
+            "Günter Karl"
+        ]
+    },
+    {
+        "id": 43,
+        "item": "Braun TP1 Radio+Turntable",
+        "author": "Dieter Rams",
+        "year": "1959",
+        "image_url": "https://c2.staticflickr.com/6/5250/5211646175_057fa3f686_b.jpg",
+        "item_options": [
+            "Sony PS-LX300USB Turntable",
+            "Rega Planar 3",
+            "Audio-Technica AT-LP120"
+        ],
+        "author_options": [
+            "Dieter Rams",
+            "Otl Aicher",
+            "Jürgen Greubel"
+        ]
+    },
+    {
+        "id": 44,
+        "item": "Braun LE1 Speaker",
+        "author": "Dieter Rams",
+        "year": "1959",
+        "image_url": "https://live.staticflickr.com/5794/23527413274_600ca01cae_b.jpg",
+        "item_options": [
+            "Bose SoundLink Revolve",
+            "JBL Charge 4",
+            "Sonos One"
+        ],
+        "author_options": [
+            "Damon Ratts",
+            "Peter Behrens",
+            "Michael Graves"
+        ]
+    },
+    {
+        "id": 45,
+        "item": "Braun T3 Pocket Radio",
+        "author": "Dieter Rams",
+        "year": "1958",
+        "image_url": "http://media-cache-ak0.pinimg.com/736x/47/25/6c/47256c8309eb0e38c1958847b2dfc94a.jpg",
+        "item_options": [
+            "Philips Pocket Radio",
+            "Sony ICF-P36",
+            "Panasonic RF-2400"
+        ],
+        "author_options": [
+            "Dieter Rams",
+            "Stefan Diez",
+            "Ronan Bouroullec"
+        ]
+    },
+    {
+        "id": 46,
+        "item": "Sony Walkman TPS-L2",
+        "author": "Sony",
+        "year": "1979",
+        "image_url": "https://o.aolcdn.com/images/dims?image_uri=https://s3.amazonaws.com/engadget-public-production/product/5/40r/sony-walkman-tps-l2-6jp.jpg&thumbnail=640,&client=49kdj93ncb8s938hkdo&signature=3f72753bd7a13c5ae6140cb38b195c7b8fd8ea6c",
+        "item_options": [
+            "Walkman TPS-L2 Sports",
+            "Sony Walkman WM-10",
+            "Panasonic RQ-SX50"
+        ],
+        "author_options": [
+            "Yves Béhar",
+            "Philippe Starck",
+            "Marc Newson"
+        ]
+    },
+    {
+        "id": 47,
+        "item": "Nintendo Game Boy",
+        "author": "Gunpei Yokoi",
+        "year": "1989",
+        "image_url": "https://m.media-amazon.com/images/I/71r3BuKrYcL.jpg",
+        "item_options": [
+            "Nintendo Game Boy Advance",
+            "Nintendo DS",
+            "Atari Lynx"
+        ],
+        "author_options": [
+            "Shigeru Miyamoto",
+            "Gunpei Yokoi",
+            "Katsuya Eguchi"
+        ]
+    },
+    {
+        "id": 48,
+        "item": "Polaroid SX-70",
+        "author": "Edwin Land",
+        "year": "1972",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Polaroid_SX-70_(4462345243).jpg",
+        "item_options": [
+            "Polaroid OneStep 2",
+            "Fujifilm Instax Mini 90",
+            "Leica Sofort"
+        ],
+        "author_options": [
+            "Marcello Nizzoli",
+            "Olivetti",
+            "Nino Zoncada"
+        ]
+    },
+    {
+        "id": 49,
+        "item": "Olivetti Lettera 22",
+        "author": "Marcello Nizzoli",
+        "year": "1950",
+        "image_url": "https://www.typewriters101.com/uploads/1/7/6/6/17660651/s766280042808218667_p207_i33_w2560.jpeg",
+        "item_options": [
+            "Olivetti Lettera 32",
+            "Brother SX-4000",
+            "Royal Quiet Deluxe"
+        ],
+        "author_options": [
+            "Gaetano Pesce",
+            "Patricia Urquiola",
+            "Nicolas Roerich"
+        ]
+    },
+    {
+        "id": 50,
+        "item": "Olivetti Valentine",
+        "author": "Ettore Sottsass & Perry King",
+        "year": "1969",
+        "image_url": "https://www.weandart.eu/wp-content/uploads/2020/05/macchina-da-scrivere-valentine.jpg",
+        "item_options": [
+            "Olivetti Valentine Typewriter",
+            "Smith-Corona Corsair",
+            "Hermes 3000"
+        ],
+        "author_options": [
+            "Perry King",
+            "Ettore Sottsass",
+            "Marcel Wanders"
+        ]
+    },
+    {
+        "id": 51,
+        "item": "Bang & Olufsen Beogram 4000",
+        "author": "Jacob Jensen",
+        "year": "1972",
+        "image_url": "https://www.lbtechreviews.com/wp-content/uploads/2020/09/Beogram4000_1972_1_300-989x734-1.jpg",
+        "item_options": [
+            "Technics SL-1200",
+            "Lenco L-75",
+            "Rega Planar 6"
+        ],
+        "author_options": [
+            "Jacob Jensen",
+            "Henrik Ødegaard",
+            "Helle Damgaard"
+        ]
+    },
+    {
+        "id": 52,
+        "item": "Ray-Ban Aviator",
+        "author": "Bausch & Lomb",
+        "year": "1936",
+        "image_url": "https://www.visiofactory.com/5009/ray-ban-aviator-large-metal-ii-gold-rb3026-l2846-62-14-large.jpg",
+        "item_options": [
+            "Ray-Ban Round",
+            "Oakley Frogskins",
+            "Maui Jim Peahi"
+        ],
+        "author_options": [
+            "Bausch & Lomb",
+            "Tom Ford",
+            "Christian Dior"
+        ]
+    },
+    {
+        "id": 53,
+        "item": "Ray-Ban Wayfarer",
+        "author": "Raymond Stegeman",
+        "year": "1956",
+        "image_url": "https://n.nordstrommedia.com/id/sr3/4e8ed8ed-3321-4a38-b011-2dea4513adda.jpeg?crop=pad&pad_color=FFF&format=jpeg&w=780&h=1196&dpr=4",
+        "item_options": [
+            "Ray-Ban Clubmaster",
+            "Oliver Peoples O’Malley",
+            "Prada PR 01OS"
+        ],
+        "author_options": [
+            "Raymond Stegeman",
+            "Charles & Ray Eames",
+            "George Nelson"
+        ]
+    },
+    {
+        "id": 54,
+        "item": "Citroën DS",
+        "author": "Flaminio Bertoni",
+        "year": "1955",
+        "image_url": "https://www.classicdriver.com/sites/default/files/cars_images/feed_352650/331.jpg",
+        "item_options": [
+            "Peugeot 404",
+            "Citroën Traction Avant",
+            "Renault Dauphine"
+        ],
+        "author_options": [
+            "Flaminio Bertoni",
+            "Renzo Piano",
+            "Le Corbusier"
+        ]
+    },
+    {
+        "id": 55,
+        "item": "Mini Cooper",
+        "author": "Alec Issigonis",
+        "year": "1959",
+        "image_url": "https://www.motortrend.com/uploads/sites/11/2015/08/1967-1971-BMC-Mini-Cooper-S-front-three-quarter-in-motion-02.jpg?w=768&width=768&q=75&format=webp",
+        "item_options": [
+            "Fiat 600",
+            "Volkswagen Golf",
+            "Mini Clubman"
+        ],
+        "author_options": [
+            "Alec Issigonis",
+            "Giovanni Michelotti",
+            "John Cooper"
+        ]
+    },
+    {
+        "id": 56,
+        "item": "Volkswagen Beetle",
+        "author": "Ferdinand Porsche",
+        "year": "1938",
+        "image_url": "https://s1.cdn.autoevolution.com/images/gallery/VOLKSWAGEN-Beetle-1520_24.jpg",
+        "item_options": [
+            "Ford Mustang",
+            "Chevrolet Camaro",
+            "Dodge Challenger"
+        ],
+        "author_options": [
+            "Ferdinand Porsche",
+            "Hans Ledwinka",
+            "Ettore Bugatti"
+        ]
+    },
+    {
+        "id": 57,
+        "item": "Fiat 500",
+        "author": "Dante Giacosa",
+        "year": "1957",
+        "image_url": "https://i1.wp.com/www.motoringresearch.com/wp-content/uploads/2015/07/01_fiat_500-1.jpg?fit=1800,1200&ssl=1",
+        "item_options": [
+            "Fiat Panda",
+            "Mini Countryman",
+            "Volkswagen Golf"
+        ],
+        "author_options": [
+            "Dante Giacosa",
+            "Giorgetto Giugiaro",
+            "Marcello Gandini"
+        ]
+    },
+    {
+        "id": 58,
+        "item": "Lamborghini Miura",
+        "author": "Marcello Gandini",
+        "year": "1966",
+        "image_url": "https://www.supercars.net/blog/wp-content/uploads/2020/12/lamborghini-miura-42617-2880x1800-1-2048x1280.jpg",
+        "item_options": [
+            "Ferrari 512 TR",
+            "Lamborghini Countach",
+            "Porsche 911 Turbo"
+        ],
+        "author_options": [
+            "Marcello Gandini",
+            "Giovanni Michelotti",
+            "Ettore Bugatti"
+        ]
+    },
+    {
+        "id": 59,
+        "item": "Ferrari 250 GTO",
+        "author": "Giotto Bizzarrini & Sergio Scaglietti",
+        "year": "1962",
+        "image_url": "https://s1.cdn.autoevolution.com/images/gallery/FERRARI-250-GTO-5526_20.jpeg",
+        "item_options": [
+            "Ferrari F40",
+            "Jaguar XJ220",
+            "Aston Martin DB9"
+        ],
+        "author_options": [
+            "Giotto Bizzarrini",
+            "Sergio Scaglietti",
+            "Ferruccio Lamborghini"
+        ]
+    },
+    {
+        "id": 60,
+        "item": "Porsche 911",
+        "author": "Ferdinand Alexander Porsche",
+        "year": "1964",
+        "image_url": "https://stat.overdrive.in/wp-content/odgallery/2020/05/56966_Porsche-911-Turbo-S_001.jpg",
+        "item_options": [
+            "Chevrolet Corvette Stingray",
+            "Ford GT",
+            "Aston Martin DB11"
+        ],
+        "author_options": [
+            "Ferdinand Alexander Porsche",
+            "Michael Mauer",
+            "Matthias Müller"
+        ]
+    },
+    {
+        "id": 61,
+        "item": "Vespa 98",
+        "author": "Corradino D'Ascanio",
+        "year": "1946",
+        "image_url": "https://s1.cdn.autoevolution.com/images/moto_gallery/VESPA-98-13905_4.jpg",
+        "item_options": [
+            "Lambretta LD",
+            "Honda Super Cub",
+            "Vespa PX"
+        ],
+        "author_options": [
+            "Corradino D'Ascanio",
+            "Giorgio Giugiaro",
+            "Massimo Tamburini"
+        ]
+    },
+    {
+        "id": 62,
+        "item": "Lambretta",
+        "author": "Ferdinando Innocenti",
+        "year": "1947",
+        "image_url": "http://upload.wikimedia.org/wikipedia/commons/2/21/Lambretta_50.jpg",
+        "item_options": [
+            "Vespa 50 Special",
+            "Lambretta Li Series 2",
+            "Moto Guzzi Airone"
+        ],
+        "author_options": [
+            "Ferdinando Innocenti",
+            "Cesare Cattaneo",
+            "Oliviero Toscani"
+        ]
+    },
+    {
+        "id": 63,
+        "item": "Eames Molded Plywood Leg Splint",
+        "author": "Charles & Ray Eames",
+        "year": "1942",
+        "image_url": "https://a.1stdibscdn.com/ray-and-charles-eames-molded-plywood-leg-splint-industrial-design-wall-art-for-sale/f_73612/f_325933321675475112637/f_32593332_1675475113615_bg_processed.jpg?disable=upscale&auto=webp&quality=60&width=960",
+        "item_options": [
+            "Charles Eames Plywood Lounge Chair",
+            "George Nelson Platform Bench",
+            "Ray & Charles Eames Lounge Chair"
+        ],
+        "author_options": [
+            "Charles & Ray Eames",
+            "George Nelson",
+            "Harry Bertoia"
+        ]
+    },
+    {
+        "id": 64,
+        "item": "Swiss Army Knife",
+        "author": "Victorinox",
+        "year": "1897",
+        "image_url": "https://images.multitools.biz/l-m/swiss-army-knife-rangergrip-boatsman-130-mm-v-995233906.jpg",
+        "item_options": [
+            "Leatherman Wave",
+            "Victorinox SwissTool",
+            "Gerber Multi-Tool"
+        ],
+        "author_options": [
+            "Victorinox",
+            "Fritz Haller",
+            "Jakob Hürzeler"
+        ]
+    },
+    {
+        "id": 65,
+        "item": "Zippo Lighter",
+        "author": "George Blaisdell",
+        "year": "1933",
+        "image_url": "https://f072605def1c9a5ef179-a0bc3fbf1884fc0965506ae2b946e1cd.ssl.cf2.rackcdn.com/product-images/Zippo_Open_White.jpg",
+        "item_options": [
+            "Bic Mini Lighter",
+            "Clipper Lighter",
+            "Zippo Slim"
+        ],
+        "author_options": [
+            "George Blaisdell",
+            "Solomon M. Isakov",
+            "Richard Palmer"
+        ]
+    },
+    {
+        "id": 66,
+        "item": "Alessi Juicy Salif",
+        "author": "Philippe Starck",
+        "year": "1990",
+        "image_url": "https://media.eataly.com/media/catalog/product/cache/21/image/9df78eab33525d08d6e5fb8d27136e95/5/0/502560-A.jpg",
+        "item_options": [
+            "Alessi Il Conico",
+            "Alessi 9091",
+            "Alessi Gnam"
+        ],
+        "author_options": [
+            "Philippe Starck",
+            "Ron Arad",
+            "Marc Newson"
+        ]
+    },
+    {
+        "id": 67,
+        "item": "Bialetti Moka Express",
+        "author": "Alfonso Bialetti",
+        "year": "1933",
+        "image_url": "https://bialetti.co.za/wp-content/uploads/2019/12/03-Moka-Express.jpg",
+        "item_options": [
+            "Bialetti Moka 3-cup",
+            "Gaggia Classic Espresso Machine",
+            "La Pavoni Europiccola"
+        ],
+        "author_options": [
+            "Alfonso Bialetti",
+            "Giovanni Bialetti",
+            "Paolo Bialetti"
+        ]
+    },
+    {
+        "id": 68,
+        "item": "Bic Cristal Pen",
+        "author": "Marcel Bich",
+        "year": "1950",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71l31T7QOxL._AC_SL1500_.jpg",
+        "item_options": [
+            "Pilot G-2",
+            "Uni-ball Jetstream",
+            "Parker Jotter"
+        ],
+        "author_options": [
+            "Marcel Bich",
+            "Eugène Schueller",
+            "Jean Gagné"
+        ]
+    },
+    {
+        "id": 69,
+        "item": "Coca-Cola Bottle",
+        "author": "Alexander Samuelson",
+        "year": "1915",
+        "image_url": "https://www.bigw.com.au/medias/sys_master/images/images/hbf/h0a/11662112784414.jpg",
+        "item_options": [
+            "Coca-Cola Contour Bottle",
+            "Pepsi Globe Bottle",
+            "Sprite Bottle"
+        ],
+        "author_options": [
+            "Alexander Samuelson",
+            "Seth P. McClung",
+            "Morrison R. Walter"
+        ]
+    },
+    {
+        "id": 70,
+        "item": "LEGO Brick",
+        "author": "Ole Kirk Christiansen",
+        "year": "1958",
+        "image_url": "http://upload.wikimedia.org/wikipedia/commons/1/19/Lego_bricks.jpg",
+        "item_options": [
+            "LEGO Duplo",
+            "LEGO Star Wars",
+            "Mega Bloks"
+        ],
+        "author_options": [
+            "Ole Kirk Christiansen",
+            "Børge Mogensen",
+            "Hans J. Wegner"
+        ]
+    },
+    {
+        "id": 71,
+        "item": "Anglepoise Lamp 1227",
+        "author": "George Carwardine",
+        "year": "1934",
+        "image_url": "https://dm4c9mjc2jvtf.cloudfront.net/product-media/460/1200/900/Anglepoise-Original-1227-Desk-Lamp.jpg",
+        "item_options": [
+            "Anglepoise Lamp 1227 Original",
+            "Tizio Desk Lamp",
+            "Artemide Tolomeo"
+        ],
+        "author_options": [
+            "Hans J. Wegner",
+            "Arne Jacobsen",
+            "Børge Mogensen"
+        ]
+    },
+    {
+        "id": 72,
+        "item": "Kartell Componibili",
+        "author": "Anna Castelli Ferrieri",
+        "year": "1969",
+        "image_url": "https://media.madeindesign.com/nuxeo/divers/7/a/7a3ce009-bd09-4c42-aed2-d3f9f07c3d16.jpg",
+        "item_options": [
+            "Kartell Componibili Set of 3",
+            "Muuto Restore Basket",
+            "Normann Copenhagen Krenit Bowl"
+        ],
+        "author_options": [
+            "Verner Panton",
+            "Poul Henningsen",
+            "Kai Kristiansen"
+        ]
+    },
+    {
+        "id": 73,
+        "item": "Normann Copenhagen Krenit Bowl",
+        "author": "Herbert Krenchel",
+        "year": "1953",
+        "image_url": "https://cdn.connox.com/m/100035/150104/media/normann-copenhagen/Krenit/Krenit-gruppe.jpg",
+        "item_options": [
+            "Hay Uchiwa Bowl",
+            "Muuto Solid Bowl",
+            "LindDNA Bowl"
+        ],
+        "author_options": [
+            "Alvar Aalto",
+            "Eero Saarinen",
+            "Marcel Breuer"
+        ]
+    },
+    {
+        "id": 74,
+        "item": "Aalto Vase",
+        "author": "Alvar Aalto",
+        "year": "1936",
+        "image_url": "https://d2mpxrrcad19ou.cloudfront.net/item_images/1116322/11424842_fullsize.jpg",
+        "item_options": [
+            "Alvar Aalto Savoy Vase",
+            "Eero Saarinen Tulip Vase",
+            "Arne Jacobsen Cylinda-Line"
+        ],
+        "author_options": [
+            "Jean Prouvé",
+            "Charlotte Perriand",
+            "Pierre Jeanneret"
+        ]
+    },
+    {
+        "id": 75,
+        "item": "Stelton EM77 Thermos",
+        "author": "Erik Magnussen",
+        "year": "1977",
+        "image_url": "https://www.nordicnest.fr/assets/blobs/stelton-thermos-stelton-em77-rouge-thermos/p_14443-13-02-4a9c9d4a31.jpg?preset=small&dpr=2",
+        "item_options": [
+            "Fellow Stagg EKG",
+            "Bodum Chambord",
+            "Breville Bambino"
+        ],
+        "author_options": [
+            "Le Corbusier",
+            "Pierre Jeanneret",
+            "Charlotte Perriand"
+        ]
+    },
+    {
+        "id": 76,
+        "item": "Arzberg Form 1382",
+        "author": "Hermann Gretsch",
+        "year": "1931",
+        "image_url": "https://i.otto.de/i/otto/05198e50-0d07-573a-aeab-c897bdc1d071/arzberg-kaffeeservice-form-1382-weiss-6-personen-porzellan-18-tlg.jpg?$formatz$",
+        "item_options": [
+            "Rosenthal TAC 21",
+            "Bodo Sperlein Tea Set",
+            "Villeroy & Boch Artesano"
+        ],
+        "author_options": [
+            "Gio Ponti",
+            "Vico Magistretti",
+            "Franco Albini"
+        ]
+    },
+    {
+        "id": 77,
+        "item": "Tupperware Wonder Bowl",
+        "author": "Earl S. Tupper",
+        "year": "1946",
+        "image_url": "https://i.pinimg.com/originals/fd/5c/8e/fd5c8e9bfe6c37f60b9cb3b255b98d64.png",
+        "item_options": [
+            "Tupperware Modular Mates",
+            "Tupperware Serving Bowls",
+            "Tupperware Classic Bowl"
+        ],
+        "author_options": [
+            "Achille Castiglioni",
+            "Pier Giacomo Castiglioni",
+            "Eugenio Gerli"
+        ]
+    },
+    {
+        "id": 78,
+        "item": "Nava Agenda 1972",
+        "author": "Max Huber",
+        "year": "1972",
+        "image_url": "https://i.pinimg.com/originals/4c/89/bc/4c89bcb368fe6be0728dee1dd54ab55a.jpg",
+        "item_options": [
+            "Nava Personal Planner",
+            "Moleskine Classic Notebook",
+            "Leuchtturm1917 Notebook"
+        ],
+        "author_options": [
+            "Antonio Citterio",
+            "Piero Lissoni",
+            "Rodolfo Dordoni"
+        ]
+    },
+    {
+        "id": 79,
+        "item": "Boby Trolley",
+        "author": "Joe Colombo",
+        "year": "1970",
+        "image_url": "https://i.pinimg.com/originals/46/75/8f/46758fb62975ef2c00dff67444611597.jpg",
+        "item_options": [
+            "Kartell Componibili Storage",
+            "Vitra Toolbox",
+            "Hay Luggage"
+        ],
+        "author_options": [
+            "Lella Vignelli",
+            "Massimo Vignelli",
+            "Tobias Wong"
+        ]
+    },
+    {
+        "id": 80,
+        "item": "Brionvega Radio Cubo",
+        "author": "Marco Zanuso & Richard Sapper",
+        "year": "1964",
+        "image_url": "https://media-assets.ad-italia.it/photos/6390e8c142f1e40412c1f78d/master/w_1600,c_limit/3.%20Brionvega,%20Radio%20Cubo%20TS502.%20Courtesy%20Richard%20Sapper%20Archives.jpg",
+        "item_options": [
+            "Philips Cube Radio",
+            "Sony ZS-PS55",
+            "Bang & Olufsen Beosound 1"
+        ],
+        "author_options": [
+            "Giorgio Armani",
+            "Jean-Paul Gaultier",
+            "Gianni Versace"
+        ]
+    },
+    {
+        "id": 81,
+        "item": "Hermès Birkin Bag",
+        "author": "Jean-Louis Dumas",
+        "year": "1984",
+        "image_url": "https://saclab.com/wp-content/uploads/2020/07/326_Hermes_Birkin_30_Porosus_Croc_2018_Black__5_SF.jpg",
+        "item_options": [
+            "Gucci Jackie Bag",
+            "Chanel 19 Bag",
+            "Fendi Baguette Bag"
+        ],
+        "author_options": [
+            "Tom Ford",
+            "Ralph Lauren",
+            "Calvin Klein"
+        ]
+    },
+    {
+        "id": 82,
+        "item": "Chanel 2.55 Bag",
+        "author": "Coco Chanel",
+        "year": "1955",
+        "image_url": "https://a.1stdibscdn.com/archivesE/upload/v_4052/1475419302869/_MG_7852_master.jpg",
+        "item_options": [
+            "Chanel Boy Bag",
+            "Louis Vuitton Alma",
+            "Prada Galleria"
+        ],
+        "author_options": [
+            "Issey Miyake",
+            "Yohji Yamamoto",
+            "Comme des Garçons"
+        ]
+    },
+    {
+        "id": 83,
+        "item": "Louis Vuitton Keepall",
+        "author": "Louis Vuitton",
+        "year": "1930",
+        "image_url": "https://cdn.shopify.com/s/files/1/1539/8211/products/IMG_3488_af799059-9eee-440f-81b3-2bb9bcb22dda.jpg?v=1561770774",
+        "item_options": [
+            "Louis Vuitton Speedy",
+            "Gucci Soho Bag",
+            "Yves Saint Laurent Sac de Jour"
+        ],
+        "author_options": [
+            "Hiroshi Fujiwara",
+            "Nigo",
+            "Jun Takahashi"
+        ]
+    },
+    {
+        "id": 84,
+        "item": "Nike Air Jordan 1",
+        "author": "Peter Moore",
+        "year": "1985",
+        "image_url": "https://media.endclothing.com/media/catalog/product/1/2/12-12-2018_nikeairjordan_1retrohighog_gymredblackwhitephotoblue_555088-602_gh_7.jpg",
+        "item_options": [
+            "Nike Dunk Low",
+            "Adidas Yeezy 350",
+            "Reebok Classic"
+        ],
+        "author_options": [
+            "Kanye West",
+            "Virgil Abloh",
+            "Jerry Lorenzo"
+        ]
+    },
+    {
+        "id": 85,
+        "item": "Adidas Stan Smith",
+        "author": "Adidas",
+        "year": "1971",
+        "image_url": "https://cdn.schuhroom.de/item/images/14528/full/adidas-Originals-Stan-Smith-Sneaker-weiss-blau-FX5501-14528_7.jpg",
+        "item_options": [
+            "Puma Clyde",
+            "Converse One Star",
+            "Nike Air Force 1"
+        ],
+        "author_options": [
+            "Tinker Hatfield",
+            "Mark Parker",
+            "John Donahoe"
+        ]
+    },
+    {
+        "id": 86,
+        "item": "Converse Chuck Taylor All-Star",
+        "author": "Converse",
+        "year": "1917",
+        "image_url": "https://i8.amplience.net/i/jpl/jd_037895_a?qlt=92&w=600&h=425&v=1&fmt=auto",
+        "item_options": [
+            "Vans Old Skool",
+            "Adidas Gazelle",
+            "Nike Blazer"
+        ],
+        "author_options": [
+            "Hiroshi Fujiwara",
+            "Tinker Hatfield",
+            "Travis Scott"
+        ]
+    },
+    {
+        "id": 87,
+        "item": "Rolex Submariner",
+        "author": "Rolex",
+        "year": "1954",
+        "image_url": "https://wannabuyawatch.com/wp-content/uploads/2021/03/52078styled-1638x2048.jpg",
+        "item_options": [
+            "Omega Seamaster",
+            "Tag Heuer Monaco",
+            "Jaeger-LeCoultre Master Control"
+        ],
+        "author_options": [
+            "Gianfranco Ferré",
+            "Alber Elbaz",
+            "Roberto Cavalli"
+        ]
+    },
+    {
+        "id": 88,
+        "item": "Sedia Hill House 1",
+        "author": "Charles Rennie Mackintosh",
+        "year": "1903",
+        "image_url": "https://www.salvioniarredamenti.it/imgcatalogo/prodotti/cassina/cassina_sedia_hill_house_1_gallery6.jpg",
+        "item_options": [
+            "Poltrona Barcelona",
+            "Sedia Eames Lounge",
+            "Sedia Panton"
+        ],
+        "author_options": [
+            "Paco Rabanne",
+            "Pierre Cardin",
+            "André Courrèges"
+        ]
+    },
+    {
+        "id": 89,
+        "item": "Poltrona Grand Confort LC3",
+        "author": "Le Corbusier, P. Jeanneret & C. Perriand",
+        "year": "1928",
+        "image_url": "https://www.miliashop.com/172535-thickbox_default/lc3-grand-confort-durable-cassina-poltrona.jpg",
+        "item_options": [
+            "Poltrona Egg",
+            "Poltrona LC4",
+            "Poltrona Barcelona"
+        ],
+        "author_options": [
+            "Ralph Lauren",
+            "Tommy Hilfiger",
+            "Michael Kors"
+        ]
+    },
+    {
+        "id": 90,
+        "item": "Sedia 3107 (Serie 7 con braccioli)",
+        "author": "Arne Jacobsen",
+        "year": "1955",
+        "image_url": "https://storedesign.shop/wp-content/uploads/2022/11/s7b.jpg",
+        "item_options": [
+            "Sedia Ant",
+            "Sedia Mies van der Rohe",
+            "Sedia Eames Molded"
+        ],
+        "author_options": [
+            "Stella McCartney",
+            "Victoria Beckham",
+            "Phoebe Philo"
+        ]
+    },
+    {
+        "id": 91,
+        "item": "Sedia Wishbone (CH24)",
+        "author": "Hans J. Wegner",
+        "year": "1949",
+        "image_url": "https://media.fds.fi/product_image/800/Wegner_CH24_Oak-oil_Natural-paper-cord_Front.jpg",
+        "item_options": [
+            "Sedia Tulip",
+            "Sedia Lounge",
+            "Sedia Cesca"
+        ],
+        "author_options": [
+            "Jean-Paul Gaultier",
+            "Thierry Mugler",
+            "Azzedine Alaïa"
+        ]
+    },
+    {
+        "id": 92,
+        "item": "Sedia J16 Rocking Chair",
+        "author": "Hans J. Wegner",
+        "year": "1944",
+        "image_url": "https://img.vntg.com/16630771097428/mid-century-j16-rocking-chair-by-hans-wegner.jpg",
+        "item_options": [
+            "Sedia Butterfly",
+            "Poltrona Lounge",
+            "Poltrona Bean Bag"
+        ],
+        "author_options": [
+            "Karl Lagerfeld",
+            "Coco Chanel",
+            "Gabrielle Bonheur"
+        ]
+    },
+    {
+        "id": 93,
+        "item": "Sedia Peacock Chair",
+        "author": "Hans J. Wegner",
+        "year": "1947",
+        "image_url": "https://lemusedifrancesca.com/app/uploads/2023/03/Peacock-chair-original.jpg",
+        "item_options": [
+            "Sedia Barrel Chair",
+            "Poltrona Butterfly",
+            "Poltrona Bubble"
+        ],
+        "author_options": [
+            "Marc Jacobs",
+            "Alexander Wang",
+            "Proenza Schouler"
+        ]
+    },
+    {
+        "id": 94,
+        "item": "Sedia The Chair (JH501)",
+        "author": "Hans J. Wegner",
+        "year": "1949",
+        "image_url": "https://d2mpxrrcad19ou.cloudfront.net/item_images/1495912/13335381_fullsize.jpg",
+        "item_options": [
+            "Poltrona Womb",
+            "Poltrona LC3",
+            "Poltrona Lounge"
+        ],
+        "author_options": [
+            "Haider Ackermann",
+            "Dries Van Noten",
+            "Junya Watanabe"
+        ]
+    },
+    {
+        "id": 95,
+        "item": "Poltrona CH25",
+        "author": "Hans J. Wegner",
+        "year": "1950",
+        "image_url": "https://media.fds.fi/product_additional/800/Wegner-CH25_Oak-oil_Side.jpg",
+        "item_options": [
+            "Poltrona Lounge Chair",
+            "Poltrona Egg",
+            "Poltrona Swan"
+        ],
+        "author_options": [
+            "Ann Demeulemeester",
+            "Haider Ackermann",
+            "Martin Margiela"
+        ]
+    },
+    {
+        "id": 96,
+        "item": "Sedia Ant (3100)",
+        "author": "Arne Jacobsen",
+        "year": "1952",
+        "image_url": "https://classicdesign.it/media/063/ant-3100-chair-fritz-hansen-1.m.webp",
+        "item_options": [
+            "Sedia Panton",
+            "Sedia Ball Chair",
+            "Sedia Icon"
+        ],
+        "author_options": [
+            "John Galliano",
+            "Riccardo Tisci",
+            "Simone Rocha"
+        ]
+    },
+    {
+        "id": 97,
+        "item": "Sedia Model 42",
+        "author": "Kai Kristiansen",
+        "year": "1956",
+        "image_url": "https://i.pinimg.com/236x/d9/0e/cd/d90ecd234f81a383149e70d4ac3e8e74.jpg",
+        "item_options": [
+            "Sedia Eames Wire",
+            "Sedia Saarinen Executive",
+            "Sedia Plywood Chair"
+        ],
+        "author_options": [
+            "Valentino Garavani",
+            "Giambattista Valli",
+            "Alessandro Michele"
+        ]
+    },
+    {
+        "id": 98,
+        "item": "Sedia Safari",
+        "author": "Kaare Klint",
+        "year": "1933",
+        "image_url": "https://www.carrozzeria900.com/wp-content/uploads/2023/03/D7000AC8-C66A-438B-AC5E-45A52E6B8C33.png",
+        "item_options": [
+            "Sedia Club Chair",
+            "Sedia Lounge",
+            "Sedia Wishbone"
+        ],
+        "author_options": [
+            "Miuccia Prada",
+            "Raf Simons",
+            "Hedi Slimane"
+        ]
+    },
+    {
+        "id": 99,
+        "item": "Sedia B3 Club Chair (Wassily Chair)",
+        "author": "Marcel Breuer",
+        "year": "1925",
+        "image_url": "http://1.bp.blogspot.com/-mr3wH22-R00/VCg-Ijw_I8I/AAAAAAAABt8/6B2cQ0bgdIQ/s1600/wassily-chair.jpg",
+        "item_options": [
+            "Poltrona LC4",
+            "Poltrona Eames Lounge",
+            "Poltrona Barcelona"
+        ],
+        "author_options": [
+            "Tadashi Shoji",
+            "Herve Leger",
+            "Issey Miyake"
+        ]
+    },
+    {
+        "id": 100,
+        "item": "Sedia DAX (Eames Armchair con gambe Eiffel)",
+        "author": "Charles & Ray Eames",
+        "year": "1950",
+        "image_url": "https://product-images.therealreal.com/HRMIL20114_3_enlarged.jpg",
+        "item_options": [
+            "Sedia LCW",
+            "Sedia Saarinen",
+            "Sedia Aluminum Chair"
+        ],
+        "author_options": [
+            "Pierre Cardin",
+            "Yves Saint Laurent",
+            "Azzedine Alaïa"
+        ]
+    },
+    {
+        "id": 101,
+        "item": "Poltrona Time-Life",
+        "author": "Charles & Ray Eames",
+        "year": "1960",
+        "image_url": "https://static.wixstatic.com/media/d8ef18_d49c1c3d26b740babea5e58894f07fd7~mv2.jpg/v1/fill/w_1203,h_556,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/poltrona_Life_01.jpg",
+        "item_options": [
+            "Poltrona LC5",
+            "Poltrona Egg",
+            "Poltrona Swan"
+        ],
+        "author_options": [
+            "Tommy Hilfiger",
+            "Calvin Klein",
+            "Ralph Lauren"
+        ]
+    },
+    {
+        "id": 102,
+        "item": "Letto Fluttua",
+        "author": "Daniele Lago",
+        "year": "2004",
+        "image_url": "https://www.dtimeshop.com/wp-content/uploads/2022/08/wildwood.jpg",
+        "item_options": [
+            "Letto Vibia",
+            "Letto Platform",
+            "Letto Zero"
+        ],
+        "author_options": [
+            "Giorgio Armani",
+            "Gianni Versace",
+            "Jean-Paul Gaultier"
+        ]
+    },
+    {
+        "id": 103,
+        "item": "Divano Marenco",
+        "author": "Mario Marenco",
+        "year": "1970",
+        "image_url": "https://img.archiexpo.it/images_ae/photo-g/4045-16447493.jpg",
+        "item_options": [
+            "Divano Lounge",
+            "Divano Panton",
+            "Divano Bertoia"
+        ],
+        "author_options": [
+            "Stella McCartney",
+            "Victoria Beckham",
+            "Phoebe Philo"
+        ]
+    },
+    {
+        "id": 104,
+        "item": "Divano Camaleonda",
+        "author": "Mario Bellini",
+        "year": "1970",
+        "image_url": "https://old.mobelaris.com/media/catalog/product/c/a/camaleonda_sofa_set_velvet_bottle_green_04_2.png",
+        "item_options": [
+            "Divano Eames",
+            "Divano Le Corbusier",
+            "Divano Arne Jacobsen"
+        ],
+        "author_options": [
+            "Pierre Cardin",
+            "André Courrèges",
+            "Paco Rabanne"
+        ]
+    },
+    {
+        "id": 105,
+        "item": "Poltrona Moon",
+        "author": "Tokujin Yoshioka",
+        "year": "2006",
+        "image_url": "https://scginteriores.com.br/wp-content/uploads/2023/02/poltrona-MOON-4.jpg",
+        "item_options": [
+            "Poltrona Barcelona",
+            "Poltrona Egg",
+            "Poltrona LC5"
+        ],
+        "author_options": [
+            "Dries Van Noten",
+            "Junya Watanabe",
+            "Haider Ackermann"
+        ]
+    },
+    {
+        "id": 106,
+        "item": "Poltrona Ribbon",
+        "author": "Pierre Paulin",
+        "year": "1966",
+        "image_url": "https://montenapoleone.com.br/wp-content/uploads/2021/09/ribbon-chair-f582-pierre-paulin-artifort-1.jpg",
+        "item_options": [
+            "Poltrona Womb",
+            "Poltrona Swing",
+            "Poltrona Bubble"
+        ],
+        "author_options": [
+            "Miuccia Prada",
+            "Raf Simons",
+            "Hedi Slimane"
+        ]
+    },
+    {
+        "id": 107,
+        "item": "Poltrona Pumpkin",
+        "author": "Pierre Paulin",
+        "year": "1971",
+        "image_url": "https://classicdesign.it/media/008/pumpkin-ligne-roset-1.m.webp",
+        "item_options": [
+            "Poltrona Bean Bag",
+            "Poltrona Ottoman",
+            "Poltrona Lounge"
+        ],
+        "author_options": [
+            "Karl Lagerfeld",
+            "Coco Chanel",
+            "Gabrielle Bonheur"
+        ]
+    },
+    {
+        "id": 108,
+        "item": "Poltrona Tongue",
+        "author": "Pierre Paulin",
+        "year": "1967",
+        "image_url": "https://cdn.webshopapp.com/shops/27403/files/428405189/1280x1000x3/seletti-poltrona-tongue-16077.jpg",
+        "item_options": [
+            "Poltrona Puff",
+            "Poltrona Swing",
+            "Poltrona Eames Lounge"
+        ],
+        "author_options": [
+            "Tadashi Shoji",
+            "Issey Miyake",
+            "Herve Leger"
+        ]
+    },
+    {
+        "id": 109,
+        "item": "Poltrona Orange Slice",
+        "author": "Pierre Paulin",
+        "year": "1960",
+        "image_url": "https://img.edilportale.com/product-thumbs/2b_ORANGE-SLICE-Artifort-38108-relc3ed2be.jpg",
+        "item_options": [
+            "Poltrona Cone",
+            "Poltrona Lounge",
+            "Poltrona LC4"
+        ],
+        "author_options": [
+            "Valentino Garavani",
+            "Giambattista Valli",
+            "Alessandro Michele"
+        ]
+    },
+    {
+        "id": 110,
+        "item": "Sedia Glove",
+        "author": "Patricia Urquiola",
+        "year": "2005",
+        "image_url": "https://data.chiarenza.store/imgprodotto/glove-sedia-ex-display_15118.jpg",
+        "item_options": [
+            "Sedia Panton",
+            "Sedia Eames Molded",
+            "Sedia Barcelona"
+        ],
+        "author_options": [
+            "Ann Demeulemeester",
+            "Martin Margiela",
+            "Haider Ackermann"
+        ]
+    },
+    {
+        "id": 111,
+        "item": "Tavolino Plana",
+        "author": "Naoto Fukasawa",
+        "year": "2002",
+        "image_url": "https://www.homeinteriors.it/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/a/cassina-plana-2.jpg",
+        "item_options": [
+            "Tavolino Noguchi",
+            "Tavolino Saarinen",
+            "Tavolino Eames"
+        ],
+        "author_options": [
+            "Jean-Paul Gaultier",
+            "Thierry Mugler",
+            "Azzedine Alaïa"
+        ]
+    },
+    {
+        "id": 112,
+        "item": "Tavolino Noguchi Cyclone",
+        "author": "Isamu Noguchi",
+        "year": "1954",
+        "image_url": "http://shop.noguchi.org/cdn/shop/products/Cyclone-42-Dining-Table-White_1024x1024.jpg?v=1586268277",
+        "item_options": [
+            "Tavolino Tulip",
+            "Tavolino Arne Jacobsen",
+            "Tavolino Legno"
+        ],
+        "author_options": [
+            "John Galliano",
+            "Riccardo Tisci",
+            "Simone Rocha"
+        ]
+    },
+    {
+        "id": 113,
+        "item": "Sedia Vegetal",
+        "author": "Ronan & Erwan Bouroullec",
+        "year": "2008",
+        "image_url": "https://www.outletarredamento.it/img/sedie/sedia-vegetal-marchiata-vitra-scontata-del-25_O2.jpg",
+        "item_options": [
+            "Sedia Lounge",
+            "Sedia Womb",
+            "Sedia Chaise Longue"
+        ],
+        "author_options": [
+            "Tinker Hatfield",
+            "Mark Parker",
+            "John Donahoe"
+        ]
+    },
+    {
+        "id": 114,
+        "item": "Sedia Slow Chair",
+        "author": "Ronan & Erwan Bouroullec",
+        "year": "2006",
+        "image_url": "https://img.edilportale.com/product-thumbs/b_SLOW-DINING-CHAIR-STELLAR-WORKS-304329-relc63e5770.jpg",
+        "item_options": [
+            "Sedia Lounge",
+            "Sedia Egg",
+            "Sedia Sedia Reclinabile"
+        ],
+        "author_options": [
+            "Hiroshi Fujiwara",
+            "Tinker Hatfield",
+            "Travis Scott"
+        ]
+    },
+    {
+        "id": 115,
+        "item": "Libreria Random",
+        "author": "Neuland Industriedesign",
+        "year": "2005",
+        "image_url": "https://media.madeindesign.com/nuxeo/products/8/3/libreria-random-3c-blu-cielo_madeindesign_285062_original.jpg",
+        "item_options": [
+            "Libreria Ptolomeo",
+            "Libreria Zigzag",
+            "Libreria Eames"
+        ],
+        "author_options": [
+            "Kanye West",
+            "Virgil Abloh",
+            "Jerry Lorenzo"
+        ]
+    },
+    {
+        "id": 116,
+        "item": "Tavolo Tense",
+        "author": "Piergiorgio & Michele Cazzaniga",
+        "year": "2009",
+        "image_url": "https://media.madeindesign.com/nuxeo/products/2/6/tavolo-rettangolare-tense-material-ottone-spazzolato_madeindesign_266511_original.jpg",
+        "item_options": [
+            "Tavolo Saarinen",
+            "Tavolo LCW",
+            "Tavolo Tulip"
+        ],
+        "author_options": [
+            "Hiroshi Fujiwara",
+            "Nigo",
+            "Jun Takahashi"
+        ]
+    },
+    {
+        "id": 117,
+        "item": "Lampada Bourgie",
+        "author": "Ferruccio Laviani",
+        "year": "2004",
+        "image_url": "https://it.myfaktory.com/images/variations/1193.jpeg",
+        "item_options": [
+            "Lampada Sunrise",
+            "Lampada Tulip",
+            "Lampada Table"
+        ],
+        "author_options": [
+            "Issey Miyake",
+            "Yohji Yamamoto",
+            "Comme des Garçons"
+        ]
+    },
+    {
+        "id": 118,
+        "item": "Lampada Zettel’z",
+        "author": "Ingo Maurer",
+        "year": "1997",
+        "image_url": "https://2.bp.blogspot.com/-gSGPuQxuuZY/WeXa3WwymPI/AAAAAAAAiIU/47We4U9c_CQSATU7WY7JZl2K0Y0bz1pAgCLcBGAs/s1600/La-lampada+-ZETTEL%27Z-compie-20+anni-01.jpg",
+        "item_options": [
+            "Lampada Arco",
+            "Lampada Sputnik",
+            "Lampada Trampolino"
+        ],
+        "author_options": [
+            "Tom Ford",
+            "Ralph Lauren",
+            "Calvin Klein"
+        ]
+    },
+    {
+        "id": 119,
+        "item": "Lampada Birdie",
+        "author": "Ludovica & Roberto Palomba",
+        "year": "2011",
+        "image_url": "https://www.moodconceptstore.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/s/c/screenshot_2023-11-13_130005_1.png",
+        "item_options": [
+            "Lampada Beacon",
+            "Lampada Helix",
+            "Lampada Iris"
+        ],
+        "author_options": [
+            "Giorgio Armani",
+            "Jean-Paul Gaultier",
+            "Gianni Versace"
+        ]
+    },
+    {
+        "id": 120,
+        "item": "Lampada Mayday",
+        "author": "Konstantin Grcic",
+        "year": "1999",
+        "image_url": "https://i0.wp.com/sbandiu.com/wp-content/uploads/2019/01/lampada-da-tavolo-may-day-nero_madeindesign_103495_original-2.jpg?resize=1140,1546&ssl=1",
+        "item_options": [
+            "Lampada Swing",
+            "Lampada Neon",
+            "Lampada Serpentine"
+        ],
+        "author_options": [
+            "Le Corbusier",
+            "Pierre Jeanneret",
+            "Charlotte Perriand"
+        ]
+    },
+    {
+        "id": 121,
+        "item": "Lampada Fork",
+        "author": "Diesel & Foscarini",
+        "year": "2009",
+        "image_url": "https://www.prometeoelectronics.it/78707-large_default/Lampada-Goccia-Fork-75-Filamento-Tungsteno-Dimmerabile-E27-30W-60-Lumen-.jpg",
+        "item_options": [
+            "Lampada Lamp",
+            "Lampada Spot",
+            "Lampada Table"
+        ],
+        "author_options": [
+            "Eero Saarinen",
+            "Charles Eames",
+            "Ray Eames"
+        ]
+    },
+    {
+        "id": 122,
+        "item": "Lampada Flos Snoopy",
+        "author": "Achille & Pier Giacomo Castiglioni",
+        "year": "1967",
+        "image_url": "https://www.light41.com/wp-content/uploads/2018/12/flos-snoopy-green-2-1449x1536.jpg",
+        "item_options": [
+            "Lampada Stealth",
+            "Lampada LED",
+            "Lampada V-Tube"
+        ],
+        "author_options": [
+            "Arne Jacobsen",
+            "Hans J. Wegner",
+            "Børge Mogensen"
+        ]
+    },
+    {
+        "id": 123,
+        "item": "Lampada Glo-Ball",
+        "author": "Jasper Morrison",
+        "year": "1998",
+        "image_url": "https://www.deplain.com/media/catalog/product/cache/2/image/9df78eab33525d08d6e5fb8d27136e95/g/l/glo-ball_s_pendant_lamps_3d_model_fbx_obj_max_f327c8a5-3b6a-437e-8151-ed0d0d46762f.jpg",
+        "item_options": [
+            "Lampada Orbit",
+            "Lampada Sphere",
+            "Lampada Floating"
+        ],
+        "author_options": [
+            "Ludwig Mies van der Rohe",
+            "Le Corbusier",
+            "Florence Knoll"
+        ]
+    },
+    {
+        "id": 124,
+        "item": "Lampada Kelvin LED",
+        "author": "Antonio Citterio",
+        "year": "2009",
+        "image_url": "https://lw-cdn.com/images/1CBAE0AAA44E/k_cb9fb30308d13f2e466b9b15134b5a3a;w_1600;h_1600;q_100/3510353.jpg",
+        "item_options": [
+            "Lampada Edison",
+            "Lampada Halo",
+            "Lampada Glow"
+        ],
+        "author_options": [
+            "Ligne Roset",
+            "Vitra",
+            "Herman Miller"
+        ]
+    },
+    {
+        "id": 125,
+        "item": "Sony Trinitron TV",
+        "author": "Sony",
+        "year": "1968",
+        "image_url": "http://www.sonyrumors.net/wp-content/uploads/2016/05/Sony_Trinitron_TV.jpg",
+        "item_options": [
+            "Sony Trinitron 1975",
+            "Panasonic Tube TV",
+            "Sharp Display"
+        ],
+        "author_options": [
+            "Verner Panton",
+            "Mogens Lassen",
+            "Poul Kjærholm"
+        ]
+    },
+    {
+        "id": 126,
+        "item": "Braun ET66 Calculator",
+        "author": "Dieter Rams",
+        "year": "1987",
+        "image_url": "https://n.nordstrommedia.com/id/sr3/e2e020b3-ca10-4154-a21f-d5652520fca7.jpeg?crop=pad&pad_color=FFF&format=jpeg&w=780&h=1196&dpr=3",
+        "item_options": [
+            "Calcolatrice Casio",
+            "Calcolatrice HP",
+            "Calcolatrice TI-83"
+        ],
+        "author_options": [
+            "Santiago Calatrava",
+            "Zaha Hadid",
+            "Frank Gehry"
+        ]
+    },
+    {
+        "id": 127,
+        "item": "Sony Discman D-50",
+        "author": "Sony",
+        "year": "1984",
+        "image_url": "https://o.aolcdn.com/images/dims?image_uri=https://s3.amazonaws.com/engadget-public-production/product/14/bip/discman-d-50-2eq8.jpg&thumbnail=640,&client=49kdj93ncb8s938hkdo&signature=e2e4ac8230857f462a28d8f013a03039ef942e9d",
+        "item_options": [
+            "Sony Walkman",
+            "Philips Discman",
+            "Sony MiniDisc Player"
+        ],
+        "author_options": [
+            "Marcel Breuer",
+            "Eileen Gray",
+            "Gio Ponti"
+        ]
+    },
+    {
+        "id": 128,
+        "item": "Bang & Olufsen BeoSound 9000",
+        "author": "David Lewis",
+        "year": "1996",
+        "image_url": "https://media.karousell.com/media/photos/products/2019/10/28/bang__olufsen_beosound_9000_6disc_cd_player_and_beolab_8000_speakers_1572241195_5a1db7890_progressive",
+        "item_options": [
+            "Bang & Olufsen BeoPlay",
+            "Sonos Sound System",
+            "Bose Speaker"
+        ],
+        "author_options": [
+            "Jean Prouvé",
+            "Pierre Paulin",
+            "Jacques Adnet"
+        ]
+    },
+    {
+        "id": 129,
+        "item": "JBL L100 Speaker",
+        "author": "Arnold Wolf",
+        "year": "1970",
+        "image_url": "https://thegadgetflow.com/wp-content/uploads/2018/09/JBL-L100-Classic-Bookshelf-Loudspeaker-03-scaled.jpg",
+        "item_options": [
+            "Bose Audio",
+            "Harman Kardon Speaker",
+            "JBL Charge"
+        ],
+        "author_options": [
+            "Harry Bertoia",
+            "Isamu Noguchi",
+            "George Nakashima"
+        ]
+    },
+    {
+        "id": 130,
+        "item": "Nintendo NES",
+        "author": "Masayuki Uemura",
+        "year": "1983",
+        "image_url": "http://www.emulationnation.com/wp-content/uploads/2010/01/original-nintendo-entertainment-system.jpg",
+        "item_options": [
+            "PlayStation",
+            "Xbox",
+            "Sega Mega Drive"
+        ],
+        "author_options": [
+            "Charlotte Perriand",
+            "Jean-Michel Frank",
+            "Pierre Jeanneret"
+        ]
+    },
+    {
+        "id": 131,
+        "item": "Nintendo Switch",
+        "author": "Nintendo",
+        "year": "2017",
+        "image_url": "https://s.hdnux.com/photos/01/23/30/12/21856956/3/rawImage.jpg",
+        "item_options": [
+            "Nintendo GameCube",
+            "PlayStation 4",
+            "Nintendo 3DS"
+        ],
+        "author_options": [
+            "Mario Bellini",
+            "Gaetano Pesce",
+            "Achille Castiglioni"
+        ]
+    },
+    {
+        "id": 132,
+        "item": "IBM ThinkPad 700C",
+        "author": "Richard Sapper",
+        "year": "1992",
+        "image_url": "https://pics.computerbase.de/9/5/3/7/9-c37f2f1d9ebcfef5/3-1080.46ae766d.png",
+        "item_options": [
+            "MacBook Pro",
+            "Sony VAIO",
+            "Dell Latitude"
+        ],
+        "author_options": [
+            "Norman Foster",
+            "Richard Rogers",
+            "Renzo Piano"
+        ]
+    },
+    {
+        "id": 133,
+        "item": "Motorola Razr V3",
+        "author": "Motorola",
+        "year": "2004",
+        "image_url": "https://c.shld.net/rpx/i/s/i/spin/image/spin_prod_361049901??hei=64&wid=64&qlt=50",
+        "item_options": [
+            "Motorola V6",
+            "Samsung Galaxy S",
+            "Nokia 3310"
+        ],
+        "author_options": [
+            "Jasper Morrison",
+            "Naoto Fukasawa",
+            "Hella Jongerius"
+        ]
+    },
+    {
+        "id": 134,
+        "item": "Casio G-Shock DW-5000C",
+        "author": "Kikuo Ibe",
+        "year": "1983",
+        "image_url": "https://cdn2.chrono24.com/images/uhren/28944238-tlpeoo925vje3iubid15flid-ExtraLarge.jpg",
+        "item_options": [
+            "Casio F91W",
+            "Casio G-Shock DW-5600",
+            "Timex Ironman"
+        ],
+        "author_options": [
+            "Patricia Urquiola",
+            "Antonio Citterio",
+            "Piero Lissoni"
+        ]
+    },
+    {
+        "id": 135,
+        "item": "Bose Wave Radio",
+        "author": "Bose",
+        "year": "1984",
+        "image_url": "https://www.bhphotovideo.com/images/images2000x2000/bose_343207_1110_wave_radio_iii_graphite_1129128.jpg",
+        "item_options": [
+            "Bose SoundLink",
+            "Sony Sound Bar",
+            "JBL PartyBox"
+        ],
+        "author_options": [
+            "Marcel Wanders",
+            "Philippe Starck",
+            "Tom Dixon"
+        ]
+    },
+    {
+        "id": 136,
+        "item": "HP 12C Financial Calculator",
+        "author": "HP",
+        "year": "1981",
+        "image_url": "http://store.hp.com/UKStore/Html/Merch/Images/c02889502_1750x1285.jpg",
+        "item_options": [
+            "HP 15 Calculator",
+            "Sharp EL-531",
+            "TI-84 Plus"
+        ],
+        "author_options": [
+            "Jean Nouvel",
+            "David Adjaye",
+            "Tadao Ando"
+        ]
+    },
+    {
+        "id": 137,
+        "item": "Apple Watch",
+        "author": "Apple",
+        "year": "2015",
+        "image_url": "https://www.rogers.com/apple-images/watch/40mm-pink-straight.png",
+        "item_options": [
+            "Apple iPhone",
+            "Samsung Galaxy Watch",
+            "Fitbit Versa"
+        ],
+        "author_options": [
+            "Zaha Hadid",
+            "Rem Koolhaas",
+            "Bjarke Ingels"
+        ]
+    },
+    {
+        "id": 138,
+        "item": "Jaguar E-Type",
+        "author": "Malcolm Sayer",
+        "year": "1961",
+        "image_url": "https://performancedrive.com.au/wp-content/uploads/2018/08/E-Type-UK-1974-Jaguar-E-Type.jpg",
+        "item_options": [
+            "Chevrolet Corvette",
+            "Jaguar F-Type",
+            "Tesla Roadster"
+        ],
+        "author_options": [
+            "Thomas Heatherwick",
+            "Frank Lloyd Wright",
+            "Le Corbusier"
+        ]
+    },
+    {
+        "id": 139,
+        "item": "Aston Martin DB5",
+        "author": "Carrozzeria Touring",
+        "year": "1963",
+        "image_url": "https://rmsothebys-cache.azureedge.net/e/f/7/3/c/2/ef73c244b6151cb05b7e1d5ba772191306e9add0.jpg",
+        "item_options": [
+            "Aston Martin V8 Vantage",
+            "Ferrari 250 GTO",
+            "Rolls-Royce Phantom"
+        ],
+        "author_options": [
+            "Herman Miller",
+            "Knoll",
+            "Vitra"
+        ]
+    },
+    {
+        "id": 140,
+        "item": "Ford Mustang",
+        "author": "Ford",
+        "year": "1964",
+        "image_url": "https://www.hdcarwallpapers.com/walls/ford_mustang_shelby_gt350_r-HD.jpg",
+        "item_options": [
+            "Ford Bronco",
+            "Chevrolet Camaro",
+            "Pontiac Firebird"
+        ],
+        "author_options": [
+            "Fritz Hansen",
+            "Carl Hansen & Søn",
+            "Gubi"
+        ]
+    },
+    {
+        "id": 141,
+        "item": "DeLorean DMC-12",
+        "author": "Giorgetto Giugiaro",
+        "year": "1981",
+        "image_url": "https://cdn.motor1.com/images/mgl/pbYL7v/s3/delorean-dmc-12-electrogenic.jpg",
+        "item_options": [
+            "Lotus Esprit",
+            "BMW i3",
+            "BMW 7 Series"
+        ],
+        "author_options": [
+            "Dieter Rams",
+            "Jony Ive",
+            "Marc Newson"
+        ]
+    },
+    {
+        "id": 142,
+        "item": "Tesla Model S",
+        "author": "Tesla",
+        "year": "2012",
+        "image_url": "https://s1.cdn.autoevolution.com/images/gallery/TESLA-MOTORS-Model-S-4693_64.jpg",
+        "item_options": [
+            "Tesla Model 3",
+            "Ford Mustang Mach-E",
+            "Lucid Air"
+        ],
+        "author_options": [
+            "Alvar Aalto",
+            "Piet Hein",
+            "Vico Magistretti"
+        ]
+    },
+    {
+        "id": 143,
+        "item": "BMW i8",
+        "author": "BMW",
+        "year": "2014",
+        "image_url": "https://i.gaw.to/content/photos/21/58/215890_2015_BMW_i8.jpg",
+        "item_options": [
+            "BMW X5",
+            "Tesla Model Y",
+            "Porsche Cayenne"
+        ],
+        "author_options": [
+            "Sori Yanagi",
+            "Tadao Ando",
+            "Isamu Noguchi"
+        ]
+    },
+    {
+        "id": 144,
+        "item": "Mercedes-Benz 300SL Gullwing",
+        "author": "Daimler-Benz",
+        "year": "1954",
+        "image_url": "https://rmsothebys-cache.azureedge.net/2/4/1/5/6/c/24156c38dc4e4072bc656f5217183a1c56b16014.jpg",
+        "item_options": [
+            "Mercedes-Benz SL",
+            "Audi R8",
+            "Porsche 911"
+        ],
+        "author_options": [
+            "Le Corbusier",
+            "Pierre Jeanneret",
+            "Charlotte Perriand"
+        ]
+    },
+    {
+        "id": 145,
+        "item": "Piaggio Ape",
+        "author": "Corradino D’Ascanio",
+        "year": "1948",
+        "image_url": "https://www.autoscout24.de/cms-content-assets/10FbCsr6yEYrZdkW5qeDze-9e6428d51beda88216368ec64b4abf44-piaggio-ape-overview-1100.jpeg",
+        "item_options": [
+            "Piaggio Vespa",
+            "Honda CB500",
+            "Lambretta 150"
+        ],
+        "author_options": [
+            "Ettore Sottsass",
+            "Michele De Lucchi",
+            "Vico Magistretti"
+        ]
+    },
+    {
+        "id": 146,
+        "item": "Concorde",
+        "author": "Aérospatiale/BAC",
+        "year": "1976",
+        "image_url": "https://cdn.britannica.com/10/60810-050-F1755FD9/passenger-transport-service-airframe-Aerospatiale-France-engines-1976.jpg",
+        "item_options": [
+            "Boeing 737",
+            "Airbus A380",
+            "Concorde SST"
+        ],
+        "author_options": [
+            "George Nelson",
+            "Harvey Probber",
+            "Bertoia"
+        ]
+    },
+    {
+        "id": 147,
+        "item": "Shinkansen Serie 0",
+        "author": "Hideo Shima",
+        "year": "1964",
+        "image_url": "https://aferioja.es/wp-content/uploads/2021/12/Serie-0-Shinkansen-1.jpg",
+        "item_options": [
+            "Shinkansen 500",
+            "Bullet Train",
+            "Eurostar"
+        ],
+        "author_options": [
+            "Tadao Ando",
+            "Frank Lloyd Wright",
+            "Kenzo Tange"
+        ]
+    },
+    {
+        "id": 148,
+        "item": "Alessi 9093 Bollitore",
+        "author": "Michael Graves",
+        "year": "1985",
+        "image_url": "https://storage.googleapis.com/deesup_vendure_prod/preview/14/bollitore-9093-alessi-deesup_2__02__preview.jpg",
+        "item_options": [
+            "Alessi 9093 Tea Kettle",
+            "Alessi 9093 Coffee Maker",
+            "Alessi 9093 Pour-over"
+        ],
+        "author_options": [
+            "Renzo Piano",
+            "Richard Rogers",
+            "Norman Foster"
+        ]
+    },
+    {
+        "id": 149,
+        "item": "Juicer Salif",
+        "author": "Philippe Starck",
+        "year": "1990",
+        "image_url": "https://cdn.shopify.com/s/files/1/0265/0083/products/31767805_view-add03_800x800.progressive.jpg?v=1607076916",
+        "item_options": [
+            "KitchenAid Juicer",
+            "Braun Citrus Juicer",
+            "Philips Juicer"
+        ],
+        "author_options": [
+            "Gaetano Pesce",
+            "Mario Bellini",
+            "Gio Ponti"
+        ]
+    },
+    {
+        "id": 150,
+        "item": "Zippo Slim Lighter",
+        "author": "Zippo",
+        "year": "1956",
+        "image_url": "https://cdn.shopify.com/s/files/1/1295/7985/products/cf7a65f9ff0c4ddcaacf19b7caf019a68a22cf23_1024x1024.jpg?v=1632423770",
+        "item_options": [
+            "BIC Classic Lighter",
+            "S.T. Dupont Lighter",
+            "Ronson Lighter"
+        ],
+        "author_options": [
+            "Pierre Paulin",
+            "Eero Saarinen",
+            "Isamu Noguchi"
+        ]
+    },
+    {
+        "id": 151,
+        "item": "LEGO Minifigure",
+        "author": "LEGO",
+        "year": "1978",
+        "image_url": "https://jaysbrickblog.com/wp-content/uploads/2022/11/LEGO-Minifigures-Series-24-Characters-Feature.jpg",
+        "item_options": [
+            "LEGO Minifigure Adventurer",
+            "LEGO Minifigure Robot",
+            "LEGO Minifigure Pirate"
+        ],
+        "author_options": [
+            "Poul Henningsen",
+            "Arne Jacobsen",
+            "Verner Panton"
+        ]
+    },
+    {
+        "id": 152,
+        "item": "Herman Miller Aeron Chair",
+        "author": "Bill Stumpf & Don Chadwick",
+        "year": "1994",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/ruXQ5PV27QTwZJKFFXQqkZ.jpg",
+        "item_options": [
+            "Steelcase Leap Chair",
+            "Herman Miller Eames Lounge Chair",
+            "Herman Miller Embody Chair"
+        ],
+        "author_options": [
+            "Piero Lissoni",
+            "Antonio Citterio",
+            "Patricia Urquiola"
+        ]
+    },
+    {
+        "id": 153,
+        "item": "Anglepoise Type 75",
+        "author": "Kenneth Grange",
+        "year": "2004",
+        "image_url": "https://lw-cdn.com/images/06BFA6CBA7F5/k_4ff44c2d269c839f81f382897465da79;w_1600;h_1600;q_100/1073120.jpg",
+        "item_options": [
+            "Artemide Tolomeo",
+            "Vitra Akari Lamp",
+            "Flos Arco Lamp"
+        ],
+        "author_options": [
+            "Fritz Hansen",
+            "Gubi",
+            "Muuto"
+        ]
+    },
+    {
+        "id": 154,
+        "item": "Rolex Daytona",
+        "author": "Rolex",
+        "year": "1963",
+        "image_url": "https://watchesbysjx.com/wp-content/uploads/2016/03/Rolex-Daytona-Steel-Ceramic-116500-LN-2.jpg",
+        "item_options": [
+            "Rolex Submariner",
+            "Omega Seamaster",
+            "Patek Philippe Nautilus"
+        ],
+        "author_options": [
+            "Herman Miller",
+            "Knoll",
+            "Vitra"
+        ]
+    },
+    {
+        "id": 155,
+        "item": "Swatch Jelly Fish",
+        "author": "Swatch",
+        "year": "1983",
+        "image_url": "https://cdn2.chrono24.com/images/uhren/26990016-2cjbycbu5id168l82tpx8lir-ExtraLarge.jpg",
+        "item_options": [
+            "Timex Weekender",
+            "Casio F91W",
+            "Swatch Irony"
+        ],
+        "author_options": [
+            "Zaha Hadid",
+            "Bjarke Ingels",
+            "Tadao Ando"
+        ]
+    },
+    {
+        "id": 156,
+        "item": "Montblanc Meisterstück 149",
+        "author": "Montblanc",
+        "year": "1924",
+        "image_url": "https://www.fahrneyspens.com/Galleria/1/129275_4-HiRes.jpg",
+        "item_options": [
+            "Parker Duofold Pen",
+            "Lamy Safari Pen",
+            "Pilot Metropolitan Pen"
+        ],
+        "author_options": [
+            "Jean Nouvel",
+            "David Adjaye",
+            "Renzo Piano"
+        ]
+    },
+    {
+        "id": 157,
+        "item": "Dyson Supersonic",
+        "author": "Dyson",
+        "year": "2016",
+        "image_url": "https://corp-giftvn.com/wp-content/uploads/2020/10/dyson4.jpg",
+        "item_options": [
+            "Philips Sonicare Toothbrush",
+            "Remington AirWave",
+            "T3 Featherweight Hair Dryer"
+        ],
+        "author_options": [
+            "Marcel Wanders",
+            "Tom Dixon",
+            "Philippe Starck"
+        ]
+    },
+    {
+        "id": 158,
+        "item": "KitchenAid Artisan Mixer",
+        "author": "KitchenAid",
+        "year": "1937",
+        "image_url": "https://i5.walmartimages.com/asr/fbc0b1ba-026b-46c9-8c89-edda2a34e03f_1.fea5884b19e45047b60caaa48cda5509.jpeg",
+        "item_options": [
+            "Vitamix Blender",
+            "Hamilton Beach Mixer",
+            "Bosch Stand Mixer"
+        ],
+        "author_options": [
+            "Jasper Morrison",
+            "Naoto Fukasawa",
+            "Hella Jongerius"
+        ]
+    },
+    {
+        "id": 159,
+        "item": "Olivetti Programma 101",
+        "author": "Pier Giorgio Perotto",
+        "year": "1965",
+        "image_url": "https://vintagecomputer.ca/wp-content/uploads/2021/10/P101-01-computer.jpg",
+        "item_options": [
+            "IBM 5100 Computer",
+            "Commodore 64",
+            "Apple I"
+        ],
+        "author_options": [
+            "Thomas Heatherwick",
+            "Frank Lloyd Wright",
+            "Rem Koolhaas"
+        ]
+    },
+    {
+        "id": 160,
+        "item": "Chanel Little Black Dress",
+        "author": "Coco Chanel",
+        "year": "1926",
+        "image_url": "https://www.angelavanrose.com/wp-content/uploads/2018/07/Coco-Chanel-Little-Black-Dress-800x1030.jpg",
+        "item_options": [
+            "Dior Little Black Dress",
+            "Chanel 2.55 Bag",
+            "Prada Black Dress"
+        ],
+        "author_options": [
+            "Ralph Rapson",
+            "Walter Gropius",
+            "Mies van der Rohe"
+        ]
+    },
+    {
+        "id": 161,
+        "item": "Hermès Kelly Bag",
+        "author": "Hermès",
+        "year": "1935",
+        "image_url": "https://a.1stdibscdn.com/archivesE/upload/1121189/v_154705821650369248063/15470582_datamatics.jpg",
+        "item_options": [
+            "Louis Vuitton Speedy Bag",
+            "Gucci Jackie Bag",
+            "Fendi Baguette Bag"
+        ],
+        "author_options": [
+            "Louis Sullivan",
+            "Le Corbusier",
+            "Frank Gehry"
+        ]
+    },
+    {
+        "id": 162,
+        "item": "Nike Air Max 1",
+        "author": "Tinker Hatfield",
+        "year": "1987",
+        "image_url": "https://i.redd.it/0k09tgr01o421.jpg",
+        "item_options": [
+            "Nike Air Jordan 1",
+            "Nike Air Force 1",
+            "Adidas Stan Smith"
+        ],
+        "author_options": [
+            "Mario Bellini",
+            "Achille Castiglioni",
+            "Ettore Sottsass"
+        ]
+    },
+    {
+        "id": 163,
+        "item": "Adidas Superstar",
+        "author": "Adidas",
+        "year": "1969",
+        "image_url": "https://www.shooos.it/media/catalog/product/cache/16/image/1350x778/9df78eab33525d08d6e5fb8d27136e95/a/d/adidas-superstar-vegan-fw22951.jpg",
+        "item_options": [
+            "Puma Suede",
+            "Converse Chuck Taylor",
+            "Reebok Classic"
+        ],
+        "author_options": [
+            "Jony Ive",
+            "Marc Newson",
+            "Yves Béhar"
+        ]
+    },
+    {
+        "id": 164,
+        "item": "Dr. Martens 1460",
+        "author": "Klaus Märtens",
+        "year": "1960",
+        "image_url": "https://decent.store/media/image/a2/b7/b6/11822006.jpg",
+        "item_options": [
+            "Dr. Martens 1461",
+            "Red Wing Iron Ranger",
+            "Timberland PRO Boots"
+        ],
+        "author_options": [
+            "Piero Lissoni",
+            "Antonio Citterio",
+            "Patricia Urquiola"
+        ]
+    },
+    {
+        "id": 165,
+        "item": "Levi’s 501 Jeans",
+        "author": "Levi Strauss & Co.",
+        "year": "1873",
+        "image_url": "https://i5.walmartimages.com/asr/713719fd-3995-489e-a566-07560e7a5d51_1.bdaefd5192c8c69ca9904c71bcc25e58.jpeg",
+        "item_options": [
+            "Wrangler 505 Jeans",
+            "Lee 101 Jeans",
+            "Dockers Alpha Jeans"
+        ],
+        "author_options": [
+            "Ronan & Erwan Bouroullec",
+            "Jasper Morrison",
+            "Naoto Fukasawa"
+        ]
+    },
+    {
+        "id": 166,
+        "item": "Gucci Horsebit Loafer",
+        "author": "Gucci",
+        "year": "1953",
+        "image_url": "https://product-images.therealreal.com/GUC161893_3_enlarged.jpg",
+        "item_options": [
+            "Prada Loafer",
+            "Tod's Gommino Loafer",
+            "Salvatore Ferragamo Gancini Loafer"
+        ],
+        "author_options": [
+            "Zaha Hadid",
+            "Frank Gehry",
+            "Renzo Piano"
+        ]
+    },
+    {
+        "id": 167,
+        "item": "Burberry Trench Coat",
+        "author": "Burberry",
+        "year": "1912",
+        "image_url": "https://assets.burberry.com/is/image/Burberryltd/9bb09af1569abecb1dc3e06ddad1c44db62a99bd.jpg?$BBY_V2_BASIC$&wid=1920",
+        "item_options": [
+            "Burberry Duffle Coat",
+            "Mackintosh Raincoat",
+            "A.P.C. Trench Coat"
+        ],
+        "author_options": [
+            "Alvar Aalto",
+            "Piet Hein",
+            "Vico Magistretti"
+        ]
+    },
+    {
+        "id": 168,
+        "item": "Fallingwater",
+        "author": "Frank Lloyd Wright",
+        "year": "1935",
+        "image_url": "https://images2.minutemediacdn.com/image/upload/c_fill,g_auto,h_1248,w_2220/v1555285987/shape/mentalfloss/fallingwaterhed-509493320.jpg?itok=GoYzHvK4",
+        "item_options": [
+            "Villa Savoye",
+            "Fallingwater",
+            "Casa Batlló"
+        ],
+        "author_options": [
+            "Gio Ponti",
+            "Achille Castiglioni",
+            "Franco Albini"
+        ]
+    },
+    {
+        "id": 169,
+        "item": "Casa sulla Cascata",
+        "author": "Frank Lloyd Wright",
+        "year": "1935",
+        "image_url": "http://www.giordanaquerceto.com/wp-content/uploads/2010/04/fallingwater-1.jpg",
+        "item_options": [
+            "Casa Blanca",
+            "Casa da Música",
+            "Casa del Agua"
+        ],
+        "author_options": [
+            "Arne Jacobsen",
+            "Verner Panton",
+            "Hans J. Wegner"
+        ]
+    },
+    {
+        "id": 170,
+        "item": "Villa Savoye",
+        "author": "Le Corbusier",
+        "year": "1929",
+        "image_url": "https://pt.wikiarquitectura.com/wp-content/uploads/2017/01/Villa-Savoye-Le-Corbusier.jpg",
+        "item_options": [
+            "Casa Farnsworth",
+            "Villa Mairea",
+            "Casa del Sol"
+        ],
+        "author_options": [
+            "Poul Henningsen",
+            "Børge Mogensen",
+            "Finn Juhl"
+        ]
+    },
+    {
+        "id": 171,
+        "item": "Casa Farnsworth",
+        "author": "Mies van der Rohe",
+        "year": "1951",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Farnsworth_House_by_Mies_Van_Der_Rohe_-_exterior-6.jpg",
+        "item_options": [
+            "Casa di Vetro",
+            "Villa Ocampo",
+            "Casa del Sole"
+        ],
+        "author_options": [
+            "Jean Prouvé",
+            "Charlotte Perriand",
+            "Pierre Jeanneret"
+        ]
+    },
+    {
+        "id": 172,
+        "item": "Sydney Opera House",
+        "author": "Jørn Utzon",
+        "year": "1973",
+        "image_url": "http://upload.wikimedia.org/wikipedia/commons/6/67/Sydney_Opera_House_Australia.jpg",
+        "item_options": [
+            "Royal Opera House",
+            "Palace of Versailles",
+            "Sydney Town Hall"
+        ],
+        "author_options": [
+            "Tadao Ando",
+            "Kenzo Tange",
+            "Kengo Kuma"
+        ]
+    },
+    {
+        "id": 173,
+        "item": "Guggenheim Museum New York",
+        "author": "Frank Lloyd Wright",
+        "year": "1959",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/NYC_-_Guggenheim_Museum.jpg",
+        "item_options": [
+            "Museum of Modern Art",
+            "Tate Modern",
+            "Louvre Museum"
+        ],
+        "author_options": [
+            "Hella Jongerius",
+            "Naoto Fukasawa",
+            "Jasper Morrison"
+        ]
+    },
+    {
+        "id": 174,
+        "item": "Torre Eiffel",
+        "author": "Gustave Eiffel",
+        "year": "1889",
+        "image_url": "https://cdn-imgix.headout.com/media/images/c90f7eb7a5825e6f5e57a5a62d05399c-25058-BestofParis-EiffelTower-Cruise-Louvre-002.jpg",
+        "item_options": [
+            "Eiffel Tower Replica",
+            "Arc de Triomphe",
+            "Notre-Dame Cathedral"
+        ],
+        "author_options": [
+            "Tom Dixon",
+            "Philippe Starck",
+            "Marcel Wanders"
+        ]
+    },
+    {
+        "id": 175,
+        "item": "Centro Pompidou",
+        "author": "Renzo Piano & Richard Rogers",
+        "year": "1977",
+        "image_url": "https://franks-travelbox.com/wp-content/uploads/2017/11/frankreich-paris-bei-spektakulacc88rem-ausblick-auf-pariser-attraktionen-bietet-das-centre-pompidou-im-zentrum-der-stadt-zeitgenocc88ssische-kunst-und-architektur-vom-feinsten-frankreich-dm.jpg",
+        "item_options": [
+            "Centro Pompadour",
+            "Le Louvre",
+            "MOMA"
+        ],
+        "author_options": [
+            "Renzo Piano",
+            "David Adjaye",
+            "Jean Nouvel"
+        ]
+    },
+    {
+        "id": 176,
+        "item": "Burj Khalifa",
+        "author": "Adrian Smith",
+        "year": "2010",
+        "image_url": "http://4.bp.blogspot.com/-aj40LPiKjUI/UmjktpZMuLI/AAAAAAAAA7w/g83TN7W1mnQ/s1600/Burj+Khalifa+in+Dubai.jpg",
+        "item_options": [
+            "Empire State Building",
+            "One World Trade Center",
+            "Burj Al Arab"
+        ],
+        "author_options": [
+            "Fritz Hansen",
+            "Knoll",
+            "Herman Miller"
+        ]
+    },
+    {
+        "id": 177,
+        "item": "Museo Guggenheim Bilbao",
+        "author": "Frank Gehry",
+        "year": "1997",
+        "image_url": "https://static.fanpage.it/wp-content/uploads/sites/10/2019/03/Bilbao_-_Guggenheim_aurore.jpg",
+        "item_options": [
+            "Guggenheim Museum Bilbao",
+            "Solomon R. Guggenheim Museum",
+            "Museum of Modern Art"
+        ],
+        "author_options": [
+            "Vitra",
+            "Muuto",
+            "Gubi"
+        ]
+    },
+    {
+        "id": 178,
+        "item": "Sedia MR10",
+        "author": "Ludwig Mies van der Rohe",
+        "year": "1927",
+        "image_url": "https://i0.wp.com/sbandiu.com/wp-content/uploads/2019/05/mies-van-der-rohe-mr-10-1.jpg?resize=1140,951&ssl=1",
+        "item_options": [
+            "Sedia Barcelona",
+            "Sedia Butterfly",
+            "Sedia Eames"
+        ],
+        "author_options": [
+            "Mies van der Rohe",
+            "Le Corbusier",
+            "Walter Gropius"
+        ]
+    },
+    {
+        "id": 179,
+        "item": "Sedia MR20",
+        "author": "Ludwig Mies van der Rohe",
+        "year": "1927",
+        "image_url": "https://d2mpxrrcad19ou.cloudfront.net/item_images/1027986/11024176_fullsize.jpg",
+        "item_options": [
+            "Sedia Lounger",
+            "Sedia Chesterfield",
+            "Sedia Windsor"
+        ],
+        "author_options": [
+            "Piet Hein Eek",
+            "Marcel Breuer",
+            "Arne Jacobsen"
+        ]
+    },
+    {
+        "id": 180,
+        "item": "Sedia PK22",
+        "author": "Poul Kjærholm",
+        "year": "1956",
+        "image_url": "https://a.1stdibscdn.com/poul-kjaerholm-pk22-lounge-chair-in-leather-for-sale/f_55732/f_324719521674924047703/f_32471952_1674924048880_bg_processed.jpg",
+        "item_options": [
+            "Sedia Tulip",
+            "Sedia Swan",
+            "Sedia Shell"
+        ],
+        "author_options": [
+            "George Nelson",
+            "Harry Bertoia",
+            "Charles and Ray Eames"
+        ]
+    },
+    {
+        "id": 181,
+        "item": "Sedia PK9 (Tulip Chair)",
+        "author": "Poul Kjærholm",
+        "year": "1960",
+        "image_url": "https://cdn.webshopapp.com/shops/313899/files/356550519/1600x2048x2/pk9-tulip-chair.jpg",
+        "item_options": [
+            "Sedia Butterfly",
+            "Sedia Eames Lounge",
+            "Sedia Tulip"
+        ],
+        "author_options": [
+            "Paolo Piva",
+            "Vico Magistretti",
+            "Gio Ponti"
+        ]
+    },
+    {
+        "id": 182,
+        "item": "Poltrona PK31",
+        "author": "Poul Kjærholm",
+        "year": "1958",
+        "image_url": "https://www.miliashop.com/186267-large_default/pk31-poltrona-fritz-hansen.jpg",
+        "item_options": [
+            "Poltrona Eames Lounge",
+            "Poltrona Panton",
+            "Poltrona Gubi"
+        ],
+        "author_options": [
+            "Luigi Caccia Dominioni",
+            "Carlo Scarpa",
+            "Giò Pomodoro"
+        ]
+    },
+    {
+        "id": 183,
+        "item": "Tavolino PK61",
+        "author": "Poul Kjærholm",
+        "year": "1956",
+        "image_url": "https://www.miliashop.com/56144-home_default/pk61-tavolino-fritz-hansen.jpg",
+        "item_options": [
+            "Tavolino Noguchi",
+            "Tavolino Eames",
+            "Tavolino Saarinen"
+        ],
+        "author_options": [
+            "Aldo Rossi",
+            "Roberto Menghi",
+            "Piero Castiglioni"
+        ]
+    },
+    {
+        "id": 184,
+        "item": "Sedia LCW",
+        "author": "Charles & Ray Eames",
+        "year": "1945",
+        "image_url": "https://www.miliashop.com/243372-thickbox_default/plywood-group-lcw-sedia-vitra.jpg",
+        "item_options": [
+            "Sedia DSR",
+            "Sedia LCM",
+            "Sedia LCW"
+        ],
+        "author_options": [
+            "Michele De Lucchi",
+            "Mario Botta",
+            "Andrea Branzi"
+        ]
+    },
+    {
+        "id": 185,
+        "item": "Chaise Longue Tokyo",
+        "author": "Charlotte Perriand",
+        "year": "1940",
+        "image_url": "https://www.mobilia.com.au/media/products/Memphis-Milano/Agelada/_productWide/Mobilia_Cassina_Tokyo_Chaise_Longue_Thumb2.jpg",
+        "item_options": [
+            "Chaise Longue LC4",
+            "Chaise Longue Panton",
+            "Chaise Longue Eames"
+        ],
+        "author_options": [
+            "Gae Aulenti",
+            "Nanda Vigo",
+            "Ettore Sottssass"
+        ]
+    },
+    {
+        "id": 186,
+        "item": "Poltrona Bibendum",
+        "author": "Eileen Gray",
+        "year": "1926",
+        "image_url": "https://storedesign.shop/wp-content/uploads/2022/11/bib.jpg",
+        "item_options": [
+            "Poltrona Eames Lounge",
+            "Poltrona LC4",
+            "Poltrona Barcelona"
+        ],
+        "author_options": [
+            "Paolo Rizzato",
+            "Gaetano Pesce",
+            "Lina Bo Bardi"
+        ]
+    },
+    {
+        "id": 187,
+        "item": "Divano Lota",
+        "author": "Eileen Gray",
+        "year": "1924",
+        "image_url": "https://img.edilportale.com/product-thumbs/b_LOTA-SOFA-ClassiCon-525102-rel75503fe1.jpg",
+        "item_options": [
+            "Divano Togo",
+            "Divano Soriana",
+            "Divano Rabbit"
+        ],
+        "author_options": [
+            "Javier Mariscal",
+            "Matali Crasset",
+            "Patricia Urquiola"
+        ]
+    },
+    {
+        "id": 188,
+        "item": "Tavolino E1027",
+        "author": "Eileen Gray",
+        "year": "1927",
+        "image_url": "https://www.salvioniarredamenti.it/imgcatalogo/prodotti/classicon/classicon_tavolino_adjustable_table_e1027_gallery3.jpg",
+        "item_options": [
+            "Tavolino Noguchi",
+            "Tavolino Saarinen",
+            "Tavolino Eames"
+        ],
+        "author_options": [
+            "Santiago Calatrava",
+            "Rafael Moneo",
+            "Enric Miralles"
+        ]
+    },
+    {
+        "id": 189,
+        "item": "Sedia Utrecht",
+        "author": "Gerrit Rietveld",
+        "year": "1935",
+        "image_url": "https://media.adeo.com/marketplace/MKP/87803487/4cdc89be75d6925a93ddbd4fe9c688e4.jpeg",
+        "item_options": [
+            "Sedia Eames DSW",
+            "Sedia Panton",
+            "Sedia Tulip"
+        ],
+        "author_options": [
+            "Michele De Lucchi",
+            "Aldo Cibic",
+            "Giulio Iacchetti"
+        ]
+    },
+    {
+        "id": 190,
+        "item": "Sedia Steltman",
+        "author": "Gerrit Rietveld",
+        "year": "1963",
+        "image_url": "https://archiveofobjects.net/wp-content/uploads/2023/08/Rietveld-Sedia-Steltman_5.png",
+        "item_options": [
+            "Sedia Womb",
+            "Sedia Barcelona",
+            "Sedia Wishbone"
+        ],
+        "author_options": [
+            "Marc Sadler",
+            "Francesco Rota",
+            "Giorgio Cattelan"
+        ]
+    },
+    {
+        "id": 191,
+        "item": "Divano Togo",
+        "author": "Michel Ducaroy",
+        "year": "1973",
+        "image_url": "https://www.allmyhome.com/15950-large_default/divano-togo.jpg",
+        "item_options": [
+            "Divano Eames",
+            "Divano Swan",
+            "Divano Togo"
+        ],
+        "author_options": [
+            "Ico Parisi",
+            "Franco Albini",
+            "Vico Magistretti"
+        ]
+    },
+    {
+        "id": 192,
+        "item": "Poltrona 720 Lady",
+        "author": "Marco Zanuso",
+        "year": "1951",
+        "image_url": "https://www.miliashop.com/58247-home_default/720-lady-poltrona-cassina.jpg",
+        "item_options": [
+            "Poltrona Eames",
+            "Poltrona LC4",
+            "Poltrona Panton"
+        ],
+        "author_options": [
+            "Andrea Branzi",
+            "Mario Bellini",
+            "Michele De Lucchi"
+        ]
+    },
+    {
+        "id": 193,
+        "item": "Sedia Bertoia Diamond",
+        "author": "Harry Bertoia",
+        "year": "1952",
+        "image_url": "https://www.modterior.com/images/D/EEI-163-BLK_2_.jpg",
+        "item_options": [
+            "Sedia Barcelona",
+            "Sedia Saarinen",
+            "Sedia Tulip"
+        ],
+        "author_options": [
+            "Adriano Olivetti",
+            "Carlo Mollino",
+            "Pierluigi Cerri"
+        ]
+    },
+    {
+        "id": 194,
+        "item": "Sedia Bertoia Side Chair",
+        "author": "Harry Bertoia",
+        "year": "1952",
+        "image_url": "https://s3.amazonaws.com/inmod/products/magnified/bertoia-side-chair/gl/ch7177b-ss-ml001-1.jpg",
+        "item_options": [
+            "Sedia Eames Lounge",
+            "Sedia Womb",
+            "Sedia Charles"
+        ],
+        "author_options": [
+            "Giuseppe Terragni",
+            "Giancarlo De Carlo",
+            "Carlo Scarpa"
+        ]
+    },
+    {
+        "id": 195,
+        "item": "Poltrona Duna 02",
+        "author": "Lievore Altherr Molina",
+        "year": "2000",
+        "image_url": "https://www.miliashop.com/71171-thickbox_default/duna-02-arper-poltrona-con-4-gambe-in-legno.jpg",
+        "item_options": [
+            "Poltrona Egg",
+            "Poltrona Arne Jacobsen",
+            "Poltrona Swan"
+        ],
+        "author_options": [
+            "Nanni Strada",
+            "Enzo Mari",
+            "Oliviero Toscani"
+        ]
+    },
+    {
+        "id": 196,
+        "item": "Sedia Alu Chair",
+        "author": "Charles & Ray Eames",
+        "year": "1958",
+        "image_url": "https://media.madeindesign.com/nuxeo/products/6/a/sedia-alu-chair-seduta-bordeaux-schienale-verde-scuro_madeindesign_363588_original.jpg",
+        "item_options": [
+            "Poltrona Panton",
+            "Poltrona Barcelona",
+            "Poltrona Egg"
+        ],
+        "author_options": [
+            "Maurizio Cattelan",
+            "Fabio Novembre",
+            "Paolo Maccione"
+        ]
+    },
+    {
+        "id": 197,
+        "item": "Poltrona Ghost",
+        "author": "Cini Boeri",
+        "year": "1987",
+        "image_url": "https://www.fiamitalia.it/wp-content/uploads/2023/03/FIAM_COP_Ghost-icona-sogno.jpg",
+        "item_options": [
+            "Poltrona Panton",
+            "Poltrona Womb",
+            "Poltrona LC4"
+        ],
+        "author_options": [
+            "Vico Magistretti",
+            "Franco Albini",
+            "Carlo Scarpa"
+        ]
+    },
+    {
+        "id": 198,
+        "item": "Sofa Serpentine",
+        "author": "Vladimir Kagan",
+        "year": "1950",
+        "image_url": "https://galeriemagazine.com/wp-content/uploads/2020/08/DSC_05-1024x640.jpg",
+        "item_options": [
+            "Divano Nelson",
+            "Divano Togo",
+            "Divano Soriana"
+        ],
+        "author_options": [
+            "René Magritte",
+            "Joan Miró",
+            "Pablo Picasso"
+        ]
+    },
+    {
+        "id": 199,
+        "item": "Sedia Houdini",
+        "author": "Stefan Diez",
+        "year": "2009",
+        "image_url": "https://img.edilportale.com/products/HOUDINI-Chair-e15-27987-relaf09884e.jpg",
+        "item_options": [
+            "Sedia DSR",
+            "Sedia Tulip",
+            "Sedia Panton"
+        ],
+        "author_options": [
+            "Carlo Bugatti",
+            "Louis Comfort Tiffany",
+            "Giovanni Pintori"
+        ]
+    },
+    {
+        "id": 200,
+        "item": "Tavolo Saarinen Executive",
+        "author": "Eero Saarinen",
+        "year": "1957",
+        "image_url": "https://media.architecturaldigest.com/photos/5d66e3fdb971c30009129c69/16:9/w_1280,c_limit/AD1019_OBJECT_LESSON_SAARINEN_01.jpg",
+        "item_options": [
+            "Tavolo Noguchi",
+            "Tavolo Saarinen",
+            "Tavolo Eames"
+        ],
+        "author_options": [
+            "Arne Jacobsen",
+            "Verner Panton",
+            "Børge Mogensen"
+        ]
+    },
+    {
+        "id": 201,
+        "item": "Sedia Navy 1006",
+        "author": "Emeco",
+        "year": "1944",
+        "image_url": "https://media.fds.fi/product_image/800/ECO-1006_EE.jpg",
+        "item_options": [
+            "Sedia Butterfly",
+            "Sedia Panton",
+            "Sedia Eames Lounge"
+        ],
+        "author_options": [
+            "Bauhaus",
+            "Modernismo",
+            "Art Deco"
+        ]
+    },
+    {
+        "id": 202,
+        "item": "Tavolo Bertil",
+        "author": "Ikea",
+        "year": "1993",
+        "image_url": "https://cdn1.vente-unique.com/thumbnails/product/1538/1538385/gallery_slider/xl/set-di-tavoli-e-sedie_21678925.jpg",
+        "item_options": [
+            "Tavolo Saarinen",
+            "Tavolo Noguchi",
+            "Tavolo Eames"
+        ],
+        "author_options": [
+            "Richard Meier",
+            "Peter Zumthor",
+            "Tadao Ando"
+        ]
+    },
+    {
+        "id": 203,
+        "item": "Libreria Ptolomeo",
+        "author": "Bruno Rainaldi",
+        "year": "2003",
+        "image_url": "https://www2.ad-on-line-store.com/wp-content/uploads/2020/08/33879.jpg",
+        "item_options": [
+            "Libreria Eames",
+            "Libreria Vitra",
+            "Libreria Muji"
+        ],
+        "author_options": [
+            "Frank Lloyd Wright",
+            "Le Corbusier",
+            "Louis Kahn"
+        ]
+    },
+    {
+        "id": 204,
+        "item": "Divano On the Rocks",
+        "author": "Francesco Binfaré",
+        "year": "2004",
+        "image_url": "https://storage.googleapis.com/deesup_vendure_prod/preview/9d/on-the-rocks__02__preview.webp",
+        "item_options": [
+            "Divano Eames",
+            "Divano Tulip",
+            "Divano Womb"
+        ],
+        "author_options": [
+            "Vignelli Associates",
+            "Tom Dixon",
+            "Timo Sarpaneva"
+        ]
+    },
+    {
+        "id": 205,
+        "item": "Lampada PH Artichoke",
+        "author": "Poul Henningsen",
+        "year": "1958",
+        "image_url": "https://media.fds.fi/product_image/1204LouisPoulsen_19_TH.jpg",
+        "item_options": [
+            "Lampada Arco",
+            "Lampada Tolomeo",
+            "Lampada Nur"
+        ],
+        "author_options": [
+            "George Nelson",
+            "Isamu Noguchi",
+            "Harry Bertoia"
+        ]
+    },
+    {
+        "id": 206,
+        "item": "Lampada Akari 10A",
+        "author": "Isamu Noguchi",
+        "year": "1951",
+        "image_url": "https://andlight.it/images/vitra/Akari-Gulvlampe-10A-Produktfoto-p.jpg",
+        "item_options": [
+            "Lampada Eclisse",
+            "Lampada Taraxacum",
+            "Lampada Panton"
+        ],
+        "author_options": [
+            "Mies van der Rohe",
+            "Walter Gropius",
+            "Le Corbusier"
+        ]
+    },
+    {
+        "id": 207,
+        "item": "Lampada Bat",
+        "author": "Gubi",
+        "year": "2021",
+        "image_url": "https://www.noritex.com/iydyBo8N5xHz84YKg/448-5911344.jpg",
+        "item_options": [
+            "Lampada Eames",
+            "Lampada Arco",
+            "Lampada Eclisse"
+        ],
+        "author_options": [
+            "Louis Sullivan",
+            "Frank Gehry",
+            "Renzo Piano"
+        ]
+    },
+    {
+        "id": 208,
+        "item": "Lampada Taccia",
+        "author": "Achille & Pier Giacomo Castiglioni",
+        "year": "1962",
+        "image_url": "https://www.deplain.com/media/catalog/product/cache/2/image/9df78eab33525d08d6e5fb8d27136e95/f/l/flos-taccia-table-lamp_1.jpg",
+        "item_options": [
+            "Lampada Eames",
+            "Lampada Vico Magistretti",
+            "Lampada Tolomeo"
+        ],
+        "author_options": [
+            "Marcel Breuer",
+            "Charles Eames",
+            "Harry Bertoia"
+        ]
+    },
+    {
+        "id": 209,
+        "item": "Lampada IC Light",
+        "author": "Michael Anastassiades",
+        "year": "2014",
+        "image_url": "https://img.edilportale.com/product-thumbs/2b_IC-LIGHTS-T1-LOW-FLOS-319439-relc091b89b.jpg",
+        "item_options": [
+            "Lampada Panton",
+            "Lampada IC",
+            "Lampada Arco"
+        ],
+        "author_options": [
+            "Ettore Sottsass",
+            "Vico Magistretti",
+            "Gio Ponti"
+        ]
+    },
+    {
+        "id": 210,
+        "item": "Lampada Aim",
+        "author": "Ronan & Erwan Bouroullec",
+        "year": "2013",
+        "image_url": "https://media.madeindesign.com/nuxeo/products/9/d/lampada-aim-led-bianco_madeindesign_209430_original.jpg",
+        "item_options": [
+            "Lampada Tolomeo",
+            "Lampada Akari",
+            "Lampada Panton"
+        ],
+        "author_options": [
+            "Piero Lissoni",
+            "Antonio Citterio",
+            "Jasper Morrison"
+        ]
+    },
+    {
+        "id": 211,
+        "item": "Braun Lectron System",
+        "author": "Dieter Rams",
+        "year": "1967",
+        "image_url": "https://www.moma.org/interactives/exhibitions/2011/talktome/blog/wp-content/uploads/2010/04/DSC070612.jpg",
+        "item_options": [
+            "Braun T1000",
+            "Sony Aibo",
+            "Philips Sonicare"
+        ],
+        "author_options": [
+            "Marcel Wanders",
+            "Philippe Starck",
+            "Tom Dixon"
+        ]
+    },
+    {
+        "id": 212,
+        "item": "Braun HL70 Hair Dryer",
+        "author": "Dieter Rams",
+        "year": "1961",
+        "image_url": "https://storables.com/wp-content/uploads/2023/09/8-incredible-braun-hair-dryer-for-2023-1693712726.jpeg",
+        "item_options": [
+            "Braun HS70",
+            "Remington Hair Dryer",
+            "Philips DryCare"
+        ],
+        "author_options": [
+            "Jonathan Adler",
+            "Marc Newson",
+            "Jony Ive"
+        ]
+    },
+    {
+        "id": 213,
+        "item": "Braun Nizo 801 Super 8 Camera",
+        "author": "Dieter Rams",
+        "year": "1972",
+        "image_url": "https://images.squarespace-cdn.com/content/v1/6039468b3da084582664ffc5/1620850393390-DL34KO29U5756EI0X64Y/Sendean+Cameras+Nizo+481+Macro+£450+01.JPG",
+        "item_options": [
+            "Sony Super 8 Camera",
+            "Canon Super 8 Camera",
+            "Nizo Super 8 Camera"
+        ],
+        "author_options": [
+            "Alessandro Mendini",
+            "Patricia Urquiola",
+            "Vico Magistretti"
+        ]
+    },
+    {
+        "id": 214,
+        "item": "Sony Aibo Robot Dog",
+        "author": "Sony",
+        "year": "1999",
+        "image_url": "https://spectrum.ieee.org/image/Mjk3Njg3NQ.jpeg",
+        "item_options": [
+            "Sony Aibo Robot Cat",
+            "Sony Aibo Robot Horse",
+            "Sony Aibo Robot Penguin"
+        ],
+        "author_options": [
+            "Zaha Hadid",
+            "Tom Dixon",
+            "Patricia Urquiola"
+        ]
+    },
+    {
+        "id": 215,
+        "item": "Sony Playstation 2",
+        "author": "Teiyu Goto",
+        "year": "2000",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/PS2-Versions.png/1200px-PS2-Versions.png",
+        "item_options": [
+            "Sony PlayStation 3",
+            "Microsoft Xbox 360",
+            "Nintendo GameCube"
+        ],
+        "author_options": [
+            "Jean Prouvé",
+            "Charlotte Perriand",
+            "Pierre Jeanneret"
+        ]
+    },
+    {
+        "id": 216,
+        "item": "Apple iPad",
+        "author": "Jonathan Ive",
+        "year": "2010",
+        "image_url": "https://www.bhphotovideo.com/images/images2500x2500/apple_32gb_ipad_pro_wi_fi_1185484.jpg",
+        "item_options": [
+            "Apple iPhone",
+            "Apple MacBook",
+            "Samsung Galaxy"
+        ],
+        "author_options": [
+            "Paola Navone",
+            "Philippe Starck",
+            "Marcel Wanders"
+        ]
+    },
+    {
+        "id": 217,
+        "item": "Bang & Olufsen Beolit 17",
+        "author": "Cecilie Manz",
+        "year": "2017",
+        "image_url": "https://www.bhphotovideo.com/images/images2500x2500/b_o_play_by_bang_olufsen_1280346_beolit_17_bluetooth_speaker_1320901.jpg",
+        "item_options": [
+            "Bang & Olufsen Beoplay A8",
+            "Bose SoundLink",
+            "Sonos One"
+        ],
+        "author_options": [
+            "Tadao Ando",
+            "Renzo Piano",
+            "Jean Nouvel"
+        ]
+    },
+    {
+        "id": 218,
+        "item": "Braun T1000 Radio",
+        "author": "Dieter Rams",
+        "year": "1963",
+        "image_url": "https://d2mpxrrcad19ou.cloudfront.net/item_images/805401/10069041_fullsize.jpg",
+        "item_options": [
+            "Sony T1000",
+            "Braun T2000",
+            "Philips T500"
+        ],
+        "author_options": [
+            "David Adjaye",
+            "Frank Gehry",
+            "Jean Nouvel"
+        ]
+    },
+    {
+        "id": 219,
+        "item": "HP-35 Calculator",
+        "author": "Hewlett-Packard",
+        "year": "1972",
+        "image_url": "http://commerce.hpcalc.org/images/35s-front-medium.jpg",
+        "item_options": [
+            "HP-45 Calculator",
+            "Texas Instruments TI-83",
+            "Casio fx-82"
+        ],
+        "author_options": [
+            "Ettore Sottsass",
+            "Mario Bellini",
+            "Franco Albini"
+        ]
+    },
+    {
+        "id": 220,
+        "item": "Macintosh 128K",
+        "author": "Apple",
+        "year": "1984",
+        "image_url": "https://www.homecomputermuseum.nl/wp-content/uploads/2018/07/d3NNqxEIC4RjEeUyTgT0.png",
+        "item_options": [
+            "Apple MacBook",
+            "Commodore 64",
+            "Atari 2600"
+        ],
+        "author_options": [
+            "Timo Sarpaneva",
+            "Jasper Morrison",
+            "Naoto Fukasawa"
+        ]
+    },
+    {
+        "id": 221,
+        "item": "iPod Shuffle",
+        "author": "Jonathan Ive",
+        "year": "2005",
+        "image_url": "https://www.lifewire.com/thmb/zCI56BPwfTXff1gw0icofdm-PEo=/5616x3744/filters:no_upscale():max_bytes(150000):strip_icc()/apple-ipod-shuffle-4th-generation-458549313-5bdb798c46e0fb005195072f.jpg",
+        "item_options": [
+            "iPod Touch",
+            "Sony Walkman",
+            "Creative Zen"
+        ],
+        "author_options": [
+            "Arne Jacobsen",
+            "Verner Panton",
+            "Hans J. Wegner"
+        ]
+    },
+    {
+        "id": 222,
+        "item": "Sony Xperia Z3",
+        "author": "Sony",
+        "year": "2014",
+        "image_url": "https://http2.mlstatic.com/sony-xperia-celular-D_NQ_NP_123011-MLM20467694895_102015-F.jpg",
+        "item_options": [
+            "Google Pixel",
+            "Apple iPhone",
+            "Huawei P30"
+        ],
+        "author_options": [
+            "Oliviero Toscani",
+            "Ettore Sottssass",
+            "Mario Bellini"
+        ]
+    },
+    {
+        "id": 223,
+        "item": "Tesla Cybertruck",
+        "author": "Tesla",
+        "year": "2023",
+        "image_url": "https://online85.thedailystar.net/sites/default/files/styles/big_202/public/images/2022/11/01/tesla_cybertruck_side.png",
+        "item_options": [
+            "Tesla Model S",
+            "Ford Mustang",
+            "Chevrolet Camaro"
+        ],
+        "author_options": [
+            "Lina Bo Bardi",
+            "Gio Ponti",
+            "Alvar Aalto"
+        ]
+    },
+    {
+        "id": 224,
+        "item": "Game Boy Advance SP",
+        "author": "Nintendo",
+        "year": "2003",
+        "image_url": "http://images4.wikia.nocookie.net/__cb20121130172708/nintendo/en/images/4/4e/Game_Boy_Advance_SP_Red_Model.png",
+        "item_options": [
+            "Nintendo Game Boy",
+            "Sony PlayStation Portable",
+            "Atari Lynx"
+        ],
+        "author_options": [
+            "Ron Arad",
+            "Marcel Wanders",
+            "Philippe Starck"
+        ]
+    },
+    {
+        "id": 225,
+        "item": "Bugatti Type 57SC Atlantic",
+        "author": "Jean Bugatti",
+        "year": "1936",
+        "image_url": "http://photo-voiture.motorlegend.com/hd/bugatti-type-57-sc-atlantic-76700.jpg",
+        "item_options": [
+            "Jaguar XK120",
+            "Maserati A6GCS",
+            "Aston Martin DB4"
+        ],
+        "author_options": [
+            "Vico Magistretti",
+            "Carlo Scarpa",
+            "Gio Ponti"
+        ]
+    },
+    {
+        "id": 226,
+        "item": "Citroën 2CV",
+        "author": "Flaminio Bertoni",
+        "year": "1948",
+        "image_url": "http://momentcar.com/images/citroen-2cv-3.jpg",
+        "item_options": [
+            "Volkswagen Beetle",
+            "Mini Cooper",
+            "Fiat 500"
+        ],
+        "author_options": [
+            "Fritz Hansen",
+            "Knoll",
+            "Herman Miller"
+        ]
+    },
+    {
+        "id": 227,
+        "item": "Ford GT40",
+        "author": "Roy Lunn",
+        "year": "1964",
+        "image_url": "https://wallup.net/wp-content/uploads/2019/09/140829-1968-ford-gt40-gulf-oil-le-mans-race-racing-supercar-classic-hh.jpg",
+        "item_options": [
+            "Chevrolet Camaro",
+            "Dodge Viper",
+            "Nissan GT-R"
+        ],
+        "author_options": [
+            "Børge Mogensen",
+            "Poul Kjaerholm",
+            "Arne Jacobsen"
+        ]
+    },
+    {
+        "id": 228,
+        "item": "Chevrolet Corvette C1",
+        "author": "Harley Earl",
+        "year": "1953",
+        "image_url": "https://s1.cdn.autoevolution.com/images/news/1958-chevrolet-corvette-c1-pro-touring-is-a-work-of-art-148387_1.jpg",
+        "item_options": [
+            "Chevrolet Corvette C2",
+            "Ford Mustang",
+            "Porsche 911"
+        ],
+        "author_options": [
+            "Bauhaus",
+            "Modernismo",
+            "Art Nouveau"
+        ]
+    },
+    {
+        "id": 229,
+        "item": "BMW 2002",
+        "author": "BMW",
+        "year": "1968",
+        "image_url": "http://cdn.bmwblog.com/wp-content/uploads/BMW-2002-tii-42.jpg",
+        "item_options": [
+            "BMW 3 Series",
+            "BMW Z4",
+            "Audi A4"
+        ],
+        "author_options": [
+            "Alvar Aalto",
+            "Jean Prouvé",
+            "Pierre Jeanneret"
+        ]
+    },
+    {
+        "id": 230,
+        "item": "Porsche Taycan",
+        "author": "Porsche",
+        "year": "2019",
+        "image_url": "https://www.supercars.net/blog/wp-content/uploads/2021/08/2021-porsche-taycan-gran-turismo.jpg",
+        "item_options": [
+            "Tesla Model 3",
+            "Audi e-tron",
+            "BMW i4"
+        ],
+        "author_options": [
+            "René Magritte",
+            "Pablo Picasso",
+            "Joan Miró"
+        ]
+    },
+    {
+        "id": 231,
+        "item": "Mercedes-Benz S-Class W126",
+        "author": "Bruno Sacco",
+        "year": "1979",
+        "image_url": "https://www.autodata1.com/media/mercedes-benz/pics/mercedes-benz-s-class-w126-[16518].jpg",
+        "item_options": [
+            "Mercedes-Benz C-Class",
+            "BMW 7 Series",
+            "Audi A8"
+        ],
+        "author_options": [
+            "Patricia Urquiola",
+            "Philippe Starck",
+            "Antonio Citterio"
+        ]
+    },
+    {
+        "id": 232,
+        "item": "Lancia Stratos",
+        "author": "Marcello Gandini",
+        "year": "1973",
+        "image_url": "https://media-r2.carsandbids.com/cdn-cgi/image/width=2080,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/rkeew5pW-mieEXzhbGu-(edit).jpg?t=169998409845",
+        "item_options": [
+            "Ferrari 308",
+            "Porsche 911",
+            "Aston Martin Vantage"
+        ],
+        "author_options": [
+            "Arne Jacobsen",
+            "Finn Juhl",
+            "Hans J. Wegner"
+        ]
+    },
+    {
+        "id": 233,
+        "item": "Dodge Challenger R/T",
+        "author": "Dodge",
+        "year": "1970",
+        "image_url": "https://www.hdcarwallpapers.com/walls/2020_dodge_challenger_rt_scat_pack_shaker_widebody_50th_anniversary_edition-HD.jpg",
+        "item_options": [
+            "Chevrolet Camaro",
+            "Ford Mustang GT",
+            "Dodge Challenger"
+        ],
+        "author_options": [
+            "Mies van der Rohe",
+            "Frank Lloyd Wright",
+            "Walter Gropius"
+        ]
+    },
+    {
+        "id": 234,
+        "item": "Honda Super Cub",
+        "author": "Soichiro Honda",
+        "year": "1958",
+        "image_url": "https://assets.newatlas.com/dims4/default/a2e009b/2147483647/strip/true/crop/1498x1080+0+0/resize/1332x960!/quality/90/?url=http://newatlas-brightspot.s3.amazonaws.com/archive/honda-cross-cub-2017-tokyo-motor-show-1.jpg",
+        "item_options": [
+            "Yamaha Vino",
+            "Honda CB500",
+            "Kawasaki Ninja"
+        ],
+        "author_options": [
+            "George Nelson",
+            "Eero Saarinen",
+            "Charles Eames"
+        ]
+    },
+    {
+        "id": 235,
+        "item": "Rolex Explorer II",
+        "author": "Rolex",
+        "year": "1971",
+        "image_url": "https://thewatchlounge.com/wp-content/uploads/2019/05/Rolex-Explorer-II-216570-The-Watch-Lounge-2-scaled.jpg",
+        "item_options": [
+            "Rolex Submariner",
+            "Omega Speedmaster",
+            "Seiko Presage"
+        ],
+        "author_options": [
+            "Marc Newson",
+            "Jony Ive",
+            "Jonathan Adler"
+        ]
+    },
+    {
+        "id": 236,
+        "item": "Seiko SKX007",
+        "author": "Seiko",
+        "year": "1996",
+        "image_url": "https://i1.wp.com/cms.sofrep.com/wp-content/uploads/2018/05/20180514_025420.jpg?ssl=1",
+        "item_options": [
+            "Tag Heuer Monaco",
+            "Casio F91W",
+            "Rolex Day-Date"
+        ],
+        "author_options": [
+            "Renzo Piano",
+            "Jean Nouvel",
+            "David Adjaye"
+        ]
+    },
+    {
+        "id": 237,
+        "item": "Victorinox SwissCard",
+        "author": "Victorinox",
+        "year": "1997",
+        "image_url": "https://www.ozfishing.com.au/assets/full/TWC_7611160013637.jpg?20220614232135",
+        "item_options": [
+            "Swiss Army Knife Classic",
+            "Leatherman Wave",
+            "Victorinox SwissTool"
+        ],
+        "author_options": [
+            "Poul Henningsen",
+            "Børge Mogensen",
+            "Arne Jacobsen"
+        ]
+    },
+    {
+        "id": 238,
+        "item": "Nespresso Pixie",
+        "author": "Nestlé",
+        "year": "2011",
+        "image_url": "https://cdn11.bigcommerce.com/s-f5f38/images/stencil/2560w/products/1029/4754/Magimix_Nespresso_Pixie_Red__59552.1531902976.jpg?c=2",
+        "item_options": [
+            "Nespresso CitiZ",
+            "Keurig K-Elite",
+            "DeLonghi EC155"
+        ],
+        "author_options": [
+            "Vico Magistretti",
+            "Franco Albini",
+            "Carlo Scarpa"
+        ]
+    },
+    {
+        "id": 239,
+        "item": "Tupperware Rock-N-Serve",
+        "author": "Earl Tupper",
+        "year": "1990",
+        "image_url": "https://cf.shopee.com.my/file/eaeb8cee7f407397d5ccd571006cff50",
+        "item_options": [
+            "Tupperware Fresh Saver",
+            "Lock & Lock Container",
+            "Sistema Storage Container"
+        ],
+        "author_options": [
+            "Zaha Hadid",
+            "Tadao Ando",
+            "Jean Nouvel"
+        ]
+    },
+    {
+        "id": 240,
+        "item": "Zippo Blu",
+        "author": "Zippo",
+        "year": "2007",
+        "image_url": "https://d2d9jg4drpo69p.cloudfront.net/cache/588x588-1/lighters/30053.jpg",
+        "item_options": [
+            "Zippo Regular Lighter",
+            "BIC Lighter",
+            "S.T. Dupont Lighter"
+        ],
+        "author_options": [
+            "Mario Bellini",
+            "Ettore Sottssass",
+            "Achille Castiglioni"
+        ]
+    },
+    {
+        "id": 241,
+        "item": "Maglite Flashlight",
+        "author": "Maglite",
+        "year": "1979",
+        "image_url": "https://www.bhphotovideo.com/images/images2500x2500/maglite_srm1re4_mag_tac_rechargeable_with_standard_1078168.jpg",
+        "item_options": [
+            "Maglite Mini Flashlight",
+            "Coleman Lantern",
+            "Streamlight Flashlight"
+        ],
+        "author_options": [
+            "Jonathan Adler",
+            "Marc Newson",
+            "Jony Ive"
+        ]
+    },
+    {
+        "id": 242,
+        "item": "Rimowa Topas Suitcase",
+        "author": "Rimowa",
+        "year": "1950",
+        "image_url": "https://product-images.therealreal.com/RWA20129_2_enlarged.jpg",
+        "item_options": [
+            "Samsonite S'Cure Suitcase",
+            "Rimowa Salsa Suitcase",
+            "Tumi Alpha 3"
+        ],
+        "author_options": [
+            "Michele De Lucchi",
+            "Mario Botta",
+            "Andrea Branzi"
+        ]
+    },
+    {
+        "id": 243,
+        "item": "Samsonite Oyster Case",
+        "author": "Samsonite",
+        "year": "1986",
+        "image_url": "http://thmb.inkfrog.com/rsz.php?username=econspiracydesign&gap=0&size=800&image=samson_aqua-1.jpg",
+        "item_options": [
+            "Samsonite Luggage",
+            "Victorinox Luggage",
+            "American Tourister Luggage"
+        ],
+        "author_options": [
+            "Tom Dixon",
+            "Philippe Starck",
+            "Marcel Wanders"
+        ]
+    },
+    {
+        "id": 244,
+        "item": "Bic 4-Color Pen",
+        "author": "Bic",
+        "year": "1970",
+        "image_url": "https://i5.walmartimages.com/asr/d0519956-00ef-4dc4-b89a-02c52f0a4437.aa14dc7e12790c6985e92547e50e5613.jpeg?odnWidth=1000&odnHeight=1000&odnBg=ffffff",
+        "item_options": [
+            "Bic Round Stic Pen",
+            "Pilot G-2 Pen",
+            "Lamy Safari Pen"
+        ],
+        "author_options": [
+            "René Magritte",
+            "Joan Miró",
+            "Pablo Picasso"
+        ]
+    },
+    {
+        "id": 245,
+        "item": "LEGO Technic",
+        "author": "LEGO",
+        "year": "1977",
+        "image_url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6304/6304407cv12d.jpg",
+        "item_options": [
+            "Mega Bloks Pro Builder",
+            "K'NEX Advanced Construction Set",
+            "Playmobil Creator Set"
+        ],
+        "author_options": [
+            "Louis Sullivan",
+            "Frank Gehry",
+            "Jean Nouvel"
+        ]
+    },
+    {
+        "id": 246,
+        "item": "Bang & Olufsen Beoplay A9",
+        "author": "Øivind Alexander Slaatto",
+        "year": "2012",
+        "image_url": "https://d2cdo4blch85n8.cloudfront.net/wp-content/uploads/2021/09/Bang-Olufsen-Beoplay-A9-4th-Gen-ROC-Edition-Speakers-Featured-image.jpg",
+        "item_options": [
+            "Sonos One",
+            "Bose SoundLink Revolve",
+            "JBL Flip 5"
+        ],
+        "author_options": [
+            "Piet Hein",
+            "Vico Magistretti",
+            "Ettore Sottsass"
+        ]
+    },
+    {
+        "id": 247,
+        "item": "Alessi Plissé Toaster",
+        "author": "Michele De Lucchi",
+        "year": "2018",
+        "image_url": "https://hivemodern.com/public_resources/full/plisse-toaster-michele-de-lucchi-alessi-3.jpg",
+        "item_options": [
+            "Breville Smart Toaster",
+            "KitchenAid Classic Toaster",
+            "Cuisinart 2-Slice Toaster"
+        ],
+        "author_options": [
+            "Marc Sadler",
+            "Francesco Rota",
+            "Giorgio Cattelan"
+        ]
+    },
+    {
+        "id": 248,
+        "item": "Philips Wake-Up Light",
+        "author": "Philips",
+        "year": "2009",
+        "image_url": "http://images.philips.com/is/image/PhilipsConsumer/HF3463_01-IMS-en_GB?wid=1250&$jpgsmall$",
+        "item_options": [
+            "Hatch Restore",
+            "Lumie Bodyclock",
+            "Revero Sunrise Alarm"
+        ],
+        "author_options": [
+            "Poul Kjaerholm",
+            "Hans J. Wegner",
+            "Verner Panton"
+        ]
+    },
+    {
+        "id": 249,
+        "item": "Moccamaster Coffee Brewer",
+        "author": "Gerard C. Smit",
+        "year": "1968",
+        "image_url": "https://cdn.shopify.com/s/files/1/0528/3545/1043/products/KBGV-MoccaMaster_0196_OffWhite_1200x.jpg?v=1623261211",
+        "item_options": [
+            "Breville Barista Express",
+            "Nespresso Creatista",
+            "DeLonghi Dinamica"
+        ],
+        "author_options": [
+            "Renzo Piano",
+            "Jean Nouvel",
+            "David Adjaye"
+        ]
+    },
+    {
+        "id": 250,
+        "item": "Prada Nylon Backpack",
+        "author": "Prada",
+        "year": "1984",
+        "image_url": "https://www.prada.com/content/dam/pradanux_products/1/1BZ/1BZ039/V44F0AI7/1BZ039_V44_F0AI7_V_OYO_SLD.png/jcr:content/renditions/cq5dam.web.white.2400.3000.jpg",
+        "item_options": [
+            "Gucci GG Supreme Backpack",
+            "Louis Vuitton Monogram Backpack",
+            "Balenciaga Arena Backpack"
+        ],
+        "author_options": [
+            "Gio Ponti",
+            "Carlo Scarpa",
+            "Vico Magistretti"
+        ]
+    },
+    {
+        "id": 251,
+        "item": "Balenciaga City Bag",
+        "author": "Balenciaga",
+        "year": "2001",
+        "image_url": "https://product-images.therealreal.com/BAL48307_3_enlarged.jpg",
+        "item_options": [
+            "Chanel Classic Flap Bag",
+            "Saint Laurent Sac De Jour",
+            "Givenchy Antigona Bag"
+        ],
+        "author_options": [
+            "Jasper Morrison",
+            "Naoto Fukasawa",
+            "Philippe Starck"
+        ]
+    },
+    {
+        "id": 252,
+        "item": "Nike Cortez",
+        "author": "Nike",
+        "year": "1972",
+        "image_url": "https://bizweb.dktcdn.net/100/427/145/products/nike-classic-cortez-leather-807471-103-6929-1200.jpg?v=1623467081427",
+        "item_options": [
+            "Adidas Samba",
+            "Puma Suede Classic",
+            "Reebok Classic Leather"
+        ],
+        "author_options": [
+            "Jean Prouvé",
+            "Charlotte Perriand",
+            "Pierre Jeanneret"
+        ]
+    },
+    {
+        "id": 253,
+        "item": "Adidas Gazelle",
+        "author": "Adidas",
+        "year": "1968",
+        "image_url": "https://www.80scasualclassics.co.uk/blog/wp-content/uploads/2017/09/adidas-Gazelle-42305843009221282483-1024x1024.jpg",
+        "item_options": [
+            "Nike Air Max 1",
+            "Vans Old Skool",
+            "Converse Chuck Taylor"
+        ],
+        "author_options": [
+            "Alvar Aalto",
+            "Le Corbusier",
+            "Piet Hein"
+        ]
+    },
+    {
+        "id": 254,
+        "item": "Timberland Yellow Boot",
+        "author": "Timberland",
+        "year": "1973",
+        "image_url": "https://images.timberland.com/is/image/TimberlandBrand/100820-icon-slide1-boot?$SCALE-ORIGINAL$",
+        "item_options": [
+            "Dr. Martens 1460",
+            "Red Wing Iron Ranger",
+            "Columbia Bugaboot"
+        ],
+        "author_options": [
+            "Mies van der Rohe",
+            "Frank Lloyd Wright",
+            "Louis Sullivan"
+        ]
+    },
+    {
+        "id": 255,
+        "item": "Ray-Ban Clubmaster",
+        "author": "Ray-Ban",
+        "year": "1986",
+        "image_url": "https://cdna.lystit.com/photos/2013/11/26/ray-ban-black-polarized-matte-clubmaster-sunglasses-black-product-1-15324394-610116443.jpeg",
+        "item_options": [
+            "Oakley Holbrook",
+            "Maui Jim Peahi",
+            "Persol PO3108S"
+        ],
+        "author_options": [
+            "Tadao Ando",
+            "Kenzo Tange",
+            "Kengo Kuma"
+        ]
+    },
+    {
+        "id": 256,
+        "item": "Cartier Love Bracelet",
+        "author": "Aldo Cipullo",
+        "year": "1969",
+        "image_url": "https://a.1stdibscdn.com/cms/CMS_GENERIC_IMAGE/1583861105_qtg2u/Cartier-Love-Bracelet.jpg",
+        "item_options": [
+            "Tiffany & Co. Elsa Peretti Heart Bracelet",
+            "David Yurman Cable Bracelet",
+            "Van Cleef & Arpels Alhambra Bracelet"
+        ],
+        "author_options": [
+            "Mario Bellini",
+            "Achille Castiglioni",
+            "Ettore Sottsass"
+        ]
+    },
+    {
+        "id": 257,
+        "item": "Omega Speedmaster Moonwatch",
+        "author": "Omega",
+        "year": "1957",
+        "image_url": "https://content.thewosgroup.com/productimage/17331157/17331157_9.jpg?impolicy=zoom",
+        "item_options": [
+            "Rolex Daytona",
+            "Tag Heuer Monaco",
+            "Breitling Navitimer"
+        ],
+        "author_options": [
+            "Renzo Piano",
+            "David Adjaye",
+            "Jean Nouvel"
+        ]
+    },
+    {
+        "id": 258,
+        "item": "Gucci GG Marmont",
+        "author": "Gucci",
+        "year": "2016",
+        "image_url": "https://images.summitmedia-digital.com/preview/images/2019/11/11/443497_HVKEG_9772_002_062_0000_Light-GG-Marmont-small-shoulder-bag.jpg",
+        "item_options": [
+            "Prada Cahier Bag",
+            "Fendi Kan I",
+            "Chloe Drew Bag"
+        ],
+        "author_options": [
+            "Louis Sullivan",
+            "Frank Gehry",
+            "Le Corbusier"
+        ]
+    },
+    {
+        "id": 259,
+        "item": "The Shard",
+        "author": "Renzo Piano",
+        "year": "2012",
+        "image_url": "https://www.budowle.pl/files/photos/building/236-a921edd268ccde9712afb2ddb4dc207728c41d82.jpeg",
+        "item_options": [
+            "Eiffel Tower",
+            "Empire State Building",
+            "Burj Khalifa"
+        ],
+        "author_options": [
+            "Jony Ive",
+            "Marc Newson",
+            "Yves Béhar"
+        ]
+    },
+    {
+        "id": 260,
+        "item": "Burj Al Arab",
+        "author": "Tom Wright",
+        "year": "1999",
+        "image_url": "https://traveldigg.com/wp-content/uploads/2016/06/Burj-Al-Arab.jpg",
+        "item_options": [
+            "Marina Bay Sands",
+            "Ritz-Carlton Hong Kong",
+            "Waldorf Astoria Dubai Palm Jumeirah"
+        ],
+        "author_options": [
+            "Jonathan Adler",
+            "Marc Newson",
+            "Jony Ive"
+        ]
+    },
+    {
+        "id": 261,
+        "item": "Casa Malaparte",
+        "author": "Adalberto Libera",
+        "year": "1943",
+        "image_url": "https://archeyes.com/wp-content/uploads/2021/12/Casa-Malaparte-Capri-Adalberto-Libera-ArchEyes-Sean-Munson-Cornelli2010.jpg",
+        "item_options": [
+            "Villa Savoye",
+            "Fallingwater",
+            "La Casa Blanca"
+        ],
+        "author_options": [
+            "Vico Magistretti",
+            "Gio Ponti",
+            "Achille Castiglioni"
+        ]
+    },
+    {
+        "id": 262,
+        "item": "Bauhaus Dessau",
+        "author": "Walter Gropius",
+        "year": "1926",
+        "image_url": "https://static.standard.co.uk/s3fs-public/thumbnails/image/2018/12/14/10/Bauhaus-design-school.jpg",
+        "item_options": [
+            "Villa Rotonda",
+            "Le Corbusier's Unite d'Habitation",
+            "Frank Lloyd Wright's Taliesin"
+        ],
+        "author_options": [
+            "Vico Magistretti",
+            "Franco Albini",
+            "Carlo Scarpa"
+        ]
+    },
+    {
+        "id": 263,
+        "item": "La Muralla Roja",
+        "author": "Ricardo Bofill",
+        "year": "1973",
+        "image_url": "https://images.adsttc.com/media/images/5f5b/c254/63c0/178c/4900/05d0/large_jpg/202009-Sebastian-Weiss-Muralla-Roja-14.jpg?1599849033",
+        "item_options": [
+            "Casa Batlló",
+            "Palace of Versailles",
+            "Château de Chambord"
+        ],
+        "author_options": [
+            "Tom Dixon",
+            "Philippe Starck",
+            "Marcel Wanders"
+        ]
+    },
+    {
+        "id": 264,
+        "item": "Turning Torso",
+        "author": "Santiago Calatrava",
+        "year": "2005",
+        "image_url": "http://2.bp.blogspot.com/-HJeMklkDMok/UbsHO0_iMzI/AAAAAAAActo/xDSZrIwTt2c/s1600/Turning+Torso,+Malmo+Sweden+14.jpg",
+        "item_options": [
+            "Willis Tower",
+            "Burj Khalifa",
+            "Shanghai Tower"
+        ],
+        "author_options": [
+            "George Nelson",
+            "Eero Saarinen",
+            "Charles Eames"
+        ]
+    },
+    {
+        "id": 265,
+        "item": "Museo MAXXI",
+        "author": "Zaha Hadid",
+        "year": "2009",
+        "image_url": "https://i0.wp.com/evemuseografia.com/wp-content/uploads/2014/07/zha_maxxi_helenebinet_1109_006.jpg?ssl=1",
+        "item_options": [
+            "Pompidou Centre",
+            "Guggenheim Museum",
+            "The Tate Modern"
+        ],
+        "author_options": [
+            "Patricia Urquiola",
+            "Marc Newson",
+            "Tom Dixon"
+        ]
+    },
+    {
+        "id": 266,
+        "item": "The Oculus, NYC",
+        "author": "Santiago Calatrava",
+        "year": "2016",
+        "image_url": "https://editphoto.net/wp-content/uploads/Occulus-16-copy.jpg",
+        "item_options": [
+            "Louvre Pyramid",
+            "Sagrada Familia",
+            "Sydney Opera House"
+        ],
+        "author_options": [
+            "Frank Gehry",
+            "Renzo Piano",
+            "Jean Nouvel"
+        ]
+    },
+    {
+        "id": 267,
+        "item": "Farnsworth House",
+        "author": "Ludwig Mies van der Rohe",
+        "year": "1951",
+        "image_url": "http://oxidearchitecture.com/wp-content/uploads/2014/08/Farnsworth-Residence.jpg",
+        "item_options": [
+            "Villa Savoye",
+            "Maison de Verre",
+            "The Glass House"
+        ],
+        "author_options": [
+            "Louis Sullivan",
+            "Walter Gropius",
+            "Le Corbusier"
+        ]
+    },
+    {
+        "id": 268,
+        "item": "Fondation Louis Vuitton",
+        "author": "Frank Gehry",
+        "year": "2014",
+        "image_url": "https://www.egfbtp.com/wp-content/uploads/2021/06/fondation_louis_vuitton_3.jpg",
+        "item_options": [
+            "Centre Pompidou",
+            "The Tate Modern",
+            "Museum of Modern Art (MoMA)"
+        ],
+        "author_options": [
+            "Timo Sarpaneva",
+            "Jasper Morrison",
+            "Naoto Fukasawa"
+        ]
+    },
+    {
+        "id": 269,
+        "item": "Museo Soumaya",
+        "author": "Fernando Romero",
+        "year": "2011",
+        "image_url": "http://ad009cdnb.archdaily.net/wp-content/uploads/2013/11/52954315e8e44e809a000014_museo-soumaya-fr-ee-fernando-romero-enterprise_015_soumaya_image_by_rafael_gamo_06.jpg",
+        "item_options": [
+            "Museo Guggenheim Bilbao",
+            "Louvre Museum",
+            "The British Museum"
+        ],
+        "author_options": [
+            "Gio Ponti",
+            "Ettore Sottssass",
+            "Vico Magistretti"
+        ]
+    },
+    {
+        "id": 270,
+        "item": "Beijing Daxing International Airport",
+        "author": "Zaha Hadid",
+        "year": "2019",
+        "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/190918141650-beijing-daxing-international-airport-aerial.jpg?q=w_1602,h_900,x_0,y_0,c_fill",
+        "item_options": [
+            "London Heathrow Terminal 5",
+            "Dubai International Airport",
+            "Singapore Changi Airport"
+        ],
+        "author_options": [
+            "Renzo Piano",
+            "Jean Nouvel",
+            "David Adjaye"
+        ]
+    },
+    {
+        "id": 271,
+        "item": "Louvre Pyramid",
+        "author": "I. M. Pei",
+        "year": "1989",
+        "image_url": "https://cms.qz.com/wp-content/uploads/2019/03/AP_050122012029-e1553952625130.jpg?quality=75&strip=all&w=1600&h=900&crop=1",
+        "item_options": [
+            "Eiffel Tower",
+            "Arc de Triomphe",
+            "Notre-Dame Cathedral"
+        ],
+        "author_options": [
+            "Poul Kjaerholm",
+            "Børge Mogensen",
+            "Hans J. Wegner"
+        ]
+    },
+    {
+        "id": 272,
+        "item": "Guggenheim Abu Dhabi",
+        "author": "Frank Gehry",
+        "year": "in corso",
+        "image_url": "https://www.headout.com/blog/wp-content/uploads/2019/03/16544990108_6224b5ff66_c.jpg",
+        "item_options": [
+            "Guggenheim Bilbao",
+            "Museum of Modern Art",
+            "Smithsonian Institution"
+        ],
+        "author_options": [
+            "Santiago Calatrava",
+            "Rafael Moneo",
+            "Enric Miralles"
+        ]
+    },
+    {
+        "id": 273,
+        "item": "Casa Batlló",
+        "author": "Antoni Gaudí",
+        "year": "1906",
+        "image_url": "https://i.pinimg.com/originals/b3/92/77/b392776a2b13ab9ee22f7528722589c3.jpg",
+        "item_options": [
+            "La Pedrera",
+            "Palau Güell",
+            "Sagrada Familia"
+        ],
+        "author_options": [
+            "Piet Hein",
+            "Naoto Fukasawa",
+            "Jasper Morrison"
+        ]
+    },
+    {
+        "id": 274,
+        "item": "Torre Velasca",
+        "author": "BBPR",
+        "year": "1958",
+        "image_url": "https://static2-living.corriereobjects.it/wp-content/uploads/2021/07/David_Orban_Torre_Velasca_Flickr.jpg",
+        "item_options": [
+            "CN Tower",
+            "Burj Khalifa",
+            "Space Needle"
+        ],
+        "author_options": [
+            "Jean Prouvé",
+            "Charlotte Perriand",
+            "Pierre Jeanneret"
+        ]
+    },
+    {
+        "id": 275,
+        "item": "Walt Disney Concert Hall",
+        "author": "Frank Gehry",
+        "year": "2003",
+        "image_url": "https://i0.wp.com/www.creedla.com/wp-content/uploads/2016/06/the-famous-walt-disney-concert-hall-los-angeles.jpg?fit=5299,3533",
+        "item_options": [
+            "Sydney Opera House",
+            "Royal Opera House",
+            "Teatro alla Scala"
+        ],
+        "author_options": [
+            "David Adjaye",
+            "Frank Gehry",
+            "Jean Nouvel"
+        ]
+    },
+    {
+        "id": 276,
+        "item": "National Museum of Qatar",
+        "author": "Jean Nouvel",
+        "year": "2019",
+        "image_url": "https://visitqatar.com/content/dam/things-to-do/art---culture/museums---galleries/national-museum-of-qatar/043A9139.jpg/jcr:content/renditions/huge-2560px.jpeg",
+        "item_options": [
+            "Louvre Abu Dhabi",
+            "Smithsonian National Museum of Natural History",
+            "The British Museum"
+        ],
+        "author_options": [
+            "Børge Mogensen",
+            "Poul Henningsen",
+            "Arne Jacobsen"
+        ]
+    },
+    {
+        "id": 277,
+        "item": "Unité d’Habitation",
+        "author": "Le Corbusier",
+        "year": "1952",
+        "image_url": "https://images.adsttc.com/media/images/63e3/52b8/42a2/a83f/89d7/1314/slideshow/ad-classics-unite-d-habitation-le-corbusier_43.jpg?1675842261",
+        "item_options": [
+            "Villa Savoye",
+            "Farnsworth House",
+            "Casa Malaparte"
+        ],
+        "author_options": [
+            "Mario Bellini",
+            "Ettore Sottssass",
+            "Achille Castiglioni"
+        ]
+    }
+]
